@@ -31,6 +31,22 @@
 
 
 /*
+& Discounts & Events page button
+*/
+/* Outranks the generic link color in inputs/links.css */
+.home_page_body_ctn .znS2DqGQQHM-.TP90UHYnpbo- {
+    color: #fff;
+    border-radius: var(--st-border-radius);
+    background-color: rgb(var(--st-blue));
+}
+.home_page_body_ctn .znS2DqGQQHM-.TP90UHYnpbo-:hover {
+    color: #fff;
+    background-color: rgb(var(--st-blue-hover));
+}
+
+
+
+/*
 & Banner
 */
 .menu_takeover_background {
