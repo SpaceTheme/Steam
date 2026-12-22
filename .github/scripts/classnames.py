@@ -23,25 +23,18 @@ PAGES = ['https://store.steampowered.com/', 'https://store.steampowered.com/app/
          'https://store.steampowered.com/wishlist/id/gabelogannewell/', 'https://store.steampowered.com/points/shop/',
          'https://steamcommunity.com/', 'https://steamcommunity.com/market/listings/730/G1807209A023004']
 
-# Steam client, webpack CSS module: 12345:(e=>{e.exports={Key:"_hash",...}})
-MODULE = re.compile(r'(\d+):\(?\w+\)?=>\{\w+\.exports=\{([^{}]*)\}\}')
-PAIR = re.compile(r'(?:"([^"]+)"|([\w$]+)):"([^"]*)"')
-# skips :export values like "1158px", which are not class names
-CLASS = re.compile(r'-?[_a-zA-Z][\w-]{7,}')
-# Store/community pages (Vite): the key names are gone, only classes like .r0DFA3TwTH8- in the CSS
-WEB_CLASS = re.compile(r'\.(_?[\w-]{11}-)(?![\w-])')
+# Steam builds the client and the store/community pages with Vite: there are no key names, only classes like r0DFA3TwTH8-
+HASHED = r'(_?[\w-]{11}-)'
+CLASS = re.compile(rf'\.{HASHED}(?![\w-])')
+LITERAL = re.compile(rf'''["'`]{HASHED}["'`]''')
 RULE = re.compile(r'([^{}]+)\{([^{}]*)\}')
 REF = re.compile(r'''["'`]((?:https://[\w.]+steamstatic\.com/|\.{1,2}/)[^"'`\s]*?\.(?:js|css)(?:\?[^"'`\s]*)?)["'`]''')
 
 
 def dump(steamui=STEAMUI):
-    modules = {}
-    for f in sorted(Path(steamui).glob('*.js')):
-        for mid, body in MODULE.findall(f.read_text(errors='ignore')):
-            pairs = PAIR.findall(body)
-            if pairs and len(pairs) == body.count(':'):
-                modules[mid] = {a or b: v for a, b, v in pairs}
-    return modules
+    """Client classes with their fingerprints. Classes that only scripts use have no rules, they get an empty one."""
+    names = {c: '' for f in steamui.glob('*.js') for c in LITERAL.findall(f.read_text(errors='ignore'))}
+    return names | fingerprints(f.read_text(errors='ignore') for f in steamui.glob('css/*.css'))
 
 
 def fetch(url, tries=5):
@@ -109,38 +102,18 @@ def crawl():
 
 
 def fingerprints(css):
-    """Web classes have no key names, so a class is known by its rules: selectors (other classes as *) plus declarations."""
+    """The classes have no key names, so a class is known by its rules: selectors (other classes as *) plus declarations."""
     rules = collections.defaultdict(set)
     for text in css:
         for selectors, body in RULE.findall(text):
             body = re.sub(r'https?://[\w.-]+', '', body)  # image URLs point at akamai or fastly at random
             for sel in selectors.split(','):
-                for c in set(WEB_CLASS.findall(sel)):
-                    rules[c].add(WEB_CLASS.sub(lambda m: '.&' if m[1] == c else '.*', sel.strip()) + '{' + body + '}')
+                for c in set(CLASS.findall(sel)):
+                    rules[c].add(CLASS.sub(lambda m: '.&' if m[1] == c else '.*', sel.strip()) + '{' + body + '}')
     return {c: hashlib.sha1('\n'.join(sorted(r)).encode()).hexdigest()[:12] for c, r in rules.items()}
 
 
-def jaccard(a, b):
-    return len(a.keys() & b.keys()) / len(a.keys() | b.keys())
-
-
 def renames(old, new):
-    found = {}
-    for mid, keys in old.items():
-        match = new.get(mid)
-        if not match or jaccard(keys, match) < .5:
-            # module id changed: take the one module with the most similar key set
-            ranked = sorted(new.values(), key=lambda m: jaccard(keys, m), reverse=True)[:2]
-            if not ranked or jaccard(keys, ranked[0]) < .5 or (len(ranked) > 1 and jaccard(keys, ranked[1]) == jaccard(keys, ranked[0])):
-                continue
-            match = ranked[0]
-        for key, value in keys.items():
-            if match.get(key, value) != value and CLASS.fullmatch(value) and CLASS.fullmatch(match[key]):
-                found[value] = None if found.get(value, match[key]) != match[key] else match[key]
-    return {k: v for k, v in found.items() if v}
-
-
-def web_renames(old, new):
     """A class maps to the one new class with the same rules. It may still be in use:
     Steam ships its sections one at a time, so old and new names run side by side for a while."""
     fresh = collections.defaultdict(list)
@@ -148,12 +121,12 @@ def web_renames(old, new):
         fresh[new[c]].append(c)
     gone = collections.Counter(old[c] for c in old.keys() - new.keys())
     kept = collections.Counter(old[c] for c in old.keys() & new.keys())
-    return {c: fresh[fp][0] for c, fp in old.items() if len(fresh[fp]) == 1
+    return {c: fresh[fp][0] for c, fp in old.items() if fp and len(fresh[fp]) == 1
             and (gone[fp] == 1 if c not in new else not gone[fp] and kept[fp] == 1)}
 
 
 def names(data):
-    return {v for m in data['steamui'].values() for v in m.values()} | data['web'].keys()
+    return data['steamui'].keys() | data['web'].keys()
 
 
 def update(path, steamui, web):
@@ -163,10 +136,10 @@ def update(path, steamui, web):
     for k, new in (('steamui', steamui), ('web', web)):
         if len(new) < len(old[k]) / 2:
             raise RuntimeError(f'only {len(new)} {k} entries found (had {len(old[k])}), parser broken?')
-    found = {**renames(old['steamui'], steamui), **web_renames(old['web'], web)}
+    found = {**renames(old['steamui'], steamui), **renames(old['web'], web)}
     data = {'steamui': steamui, 'web': web, 'renamed': {**old['renamed'], **found}}
     current = names(data)
-    gone = {c for c in names(old) - current - found.keys() if CLASS.fullmatch(c)}
+    gone = names(old) - current - found.keys()
     data['removed'] = sorted((set(old['removed']) | gone) - current)
     if data == raw:
         return None
@@ -280,6 +253,11 @@ def git(*args, cwd=CLONE):
                           env={**os.environ, 'GIT_TERMINAL_PROMPT': '0'}).stdout
 
 
+def webpack(path):
+    """Lists from before Steam's client moved to Vite hold {module: {key: class}}."""
+    return any(isinstance(v, dict) for v in json.loads(path.read_text())['steamui'].values())
+
+
 def check():
     files = list(STEAMUI.glob('*.js'))
     if not files:
@@ -293,8 +271,10 @@ def check():
     git('pull', '--ff-only')
     if not (CLONE / LIST).exists():
         return f'{LIST} is not on main yet'
-    if not STATE.exists():
+    if not STATE.exists() or webpack(STATE):
         shutil.copy(CLONE / LIST, STATE)
+    if webpack(STATE):
+        return 'The list on main is from before Vite, push the new one first'
     # the newest names stay local; only renames go to GitHub, new classes alone would spam main with commits
     update(STATE, steamui, web)
     pushed = json.loads(git('show', f'@{{u}}:{LIST}'))
@@ -354,19 +334,13 @@ def tray():
 
 
 def test():
-    old = {'1': {'A': '_aaaaaaaaaaaa', 'B': '_bbbbbbbbbbbb', 'Break': '1158px'},
-           '2': {'C': '_cccccccccccc', 'D': '_dddddddddddd'}}
-    # module 2 moved to id 9, A renamed, the :export value changed too
-    new = {'1': {'A': '_AAAAAAAAAAAA', 'B': '_bbbbbbbbbbbb', 'Break': '1200px'},
-           '9': {'C': '_CCCCCCCCCCCC', 'D': '_dddddddddddd'}}
-    assert renames(old, new) == {'_aaaaaaaaaaaa': '_AAAAAAAAAAAA', '_cccccccccccc': '_CCCCCCCCCCCC'}
-    # web: w1 renamed with the same rules (its neighbour is renamed too), w3 gone with changed rules
-    web_old = fingerprints(['.w1aaaaaaaaa- .w2aaaaaaaaa-{color:red}.w2aaaaaaaaa-:hover{color:#fff}@media (max-width:9px){.w3aaaaaaaaa-{margin:0}}'])
-    web_new = fingerprints(['.w1bbbbbbbbb- .w2bbbbbbbbb-{color:red}.w2aaaaaaaaa-:hover{color:#000}@media (max-width:9px){.w3bbbbbbbbb-{margin:1px}}'])
-    assert web_renames(web_old, web_new) == {'w1aaaaaaaaa-': 'w1bbbbbbbbb-'}, web_renames(web_old, web_new)
+    # w1 renamed with the same rules (its neighbour is renamed too), w3 gone with changed rules
+    old = fingerprints(['.w1aaaaaaaaa- .w2aaaaaaaaa-{color:red}.w2aaaaaaaaa-:hover{color:#fff}@media (max-width:9px){.w3aaaaaaaaa-{margin:0}}'])
+    new = fingerprints(['.w1bbbbbbbbb- .w2bbbbbbbbb-{color:red}.w2aaaaaaaaa-:hover{color:#000}@media (max-width:9px){.w3bbbbbbbbb-{margin:1px}}'])
+    assert renames(old, new) == {'w1aaaaaaaaa-': 'w1bbbbbbbbb-'}, renames(old, new)
     # one section got the new name, the old one is still in use elsewhere
     twin = fingerprints(['.t1aaaaaaaaa-{gap:1px}.t2aaaaaaaaa-{gap:2px}.t3aaaaaaaaa-{gap:2px}'])
-    assert web_renames(twin, fingerprints(['.t1aaaaaaaaa-,.t1bbbbbbbbb-{gap:1px}.t2aaaaaaaaa-,.t3aaaaaaaaa-,.t2bbbbbbbbb-{gap:2px}'])) == {'t1aaaaaaaaa-': 't1bbbbbbbbb-'}
+    assert renames(twin, fingerprints(['.t1aaaaaaaaa-,.t1bbbbbbbbb-{gap:1px}.t2aaaaaaaaa-,.t3aaaaaaaaa-,.t2bbbbbbbbb-{gap:2px}'])) == {'t1aaaaaaaaa-': 't1bbbbbbbbb-'}
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         (root / '.github').mkdir()
@@ -384,15 +358,24 @@ def test():
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         (root / '.github').mkdir()
-        assert update(root / LIST, old, web_old) == {}
-        assert update(root / LIST, new, web_new) == {**renames(old, new), 'w1aaaaaaaaa-': 'w1bbbbbbbbb-'}
-        assert update(root / LIST, new, web_new) is None
-        # a later build renames A again: old theme files must still land on the newest name
-        assert update(root / LIST, {**new, '1': {**new['1'], 'A': '_xxxxxxxxxxxx'}}, web_new)
+        assert update(root / LIST, {}, old) == {}
+        assert update(root / LIST, {}, new) == {'w1aaaaaaaaa-': 'w1bbbbbbbbb-'}
+        assert update(root / LIST, {}, new) is None
+        # a later build renames w1 again: old theme files must still land on the newest name
+        assert update(root / LIST, {}, {('w1ccccccccc-' if c == 'w1bbbbbbbbb-' else c): fp for c, fp in new.items()})
         assert 'w3aaaaaaaaa-' in json.loads((root / LIST).read_text())['removed']
-        (root / 'a.css').write_text('._aaaaaaaaaaaa ._cccccccccccc_x, ._AAAAAAAAAAAA ._cccccccccccc { width: 1158px }\n.w1aaaaaaaaa- .w3aaaaaaaaa- {}')
+        (root / 'a.css').write_text('.w1aaaaaaaaa- .w1aaaaaaaaa-x, .w1bbbbbbbbb- .w3aaaaaaaaa- {}')
         apply(root)
-        assert (root / 'a.css').read_text() == '._xxxxxxxxxxxx ._cccccccccccc_x, ._xxxxxxxxxxxx ._CCCCCCCCCCCC { width: 1158px }\n.w1bbbbbbbbb- .w3aaaaaaaaa- {}'
+        assert (root / 'a.css').read_text() == '.w1ccccccccc- .w1aaaaaaaaa-x, .w1ccccccccc- .w3aaaaaaaaa- {}'
+    with tempfile.TemporaryDirectory() as tmp:
+        ui = Path(tmp)
+        (ui / 'css').mkdir()
+        (ui / 'a.js').write_text('a=`c1aaaaaaaaa-`,b=`_-1aaaaaaaaa-`,c=`not-a-class`')
+        (ui / 'css/a.css').write_text('.c1aaaaaaaaa-{gap:1px}')
+        client = dump(ui)
+        assert client.keys() == {'c1aaaaaaaaa-', '_-1aaaaaaaaa-'} and client['c1aaaaaaaaa-'] and not client['_-1aaaaaaaaa-']
+        # a script-only class has nothing to match on
+        assert renames(client, {'c1bbbbbbbbb-': client['c1aaaaaaaaa-'], '_-1bbbbbbbbb-': ''}) == {'c1aaaaaaaaa-': 'c1bbbbbbbbb-'}
     print('ok')
 
 

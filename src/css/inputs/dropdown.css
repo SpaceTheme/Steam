@@ -11,8 +11,8 @@
     background-color: rgb(var(--st-color-4), .8) !important;
 }
 
-._1YdRdM9TZ_3Xolwv9aVEv- ._DialogInputContainer,
-._1tBzypb5E2AwNuBuVns9Hl ._DialogInputContainer {
+.HgAA6kqj8wo- ._DialogInputContainer,
+.O5lPglDeCIk- ._DialogInputContainer {
     padding: 6px !important;
 }
 
@@ -69,27 +69,27 @@
 
 
 /** Items */
-.DesktopUI .DialogMenuPosition.visible ._DialogInputContainer ._2oAiZidGyUxL-hfupFDQ2m {
+.DesktopUI .DialogMenuPosition.visible ._DialogInputContainer .S7ceo4XABGY- {
     margin: 0 !important;
     padding: 6px 12px !important;
     font-weight: 500 !important;
     color: #9c9c9c !important;
     background: unset !important;
 }
-.DesktopUI .DialogMenuPosition.visible ._DialogInputContainer ._2oAiZidGyUxL-hfupFDQ2m:hover {
+.DesktopUI .DialogMenuPosition.visible ._DialogInputContainer .S7ceo4XABGY-:hover {
     color: #fff !important;
     background-color: rgb(var(--st-color-2)) !important;
 }
 
 
 /** Divider */
-.DesktopUI .DialogMenuPosition.visible ._DialogInputContainer ._2oAiZidGyUxL-hfupFDQ2m._2U_Y7A-0lddoJdrJBvf8JE {
+.DesktopUI .DialogMenuPosition.visible ._DialogInputContainer .S7ceo4XABGY-.Q2zb0pHdqR0- {
     overflow: visible !important;
     position: relative !important;
     margin-top: 7px !important;
     border: unset !important;
 }
-.DesktopUI .DialogMenuPosition.visible ._DialogInputContainer ._2oAiZidGyUxL-hfupFDQ2m._2U_Y7A-0lddoJdrJBvf8JE::before {
+.DesktopUI .DialogMenuPosition.visible ._DialogInputContainer .S7ceo4XABGY-.Q2zb0pHdqR0-::before {
     content: "";
     position: absolute;
     top: -5px;

@@ -33,7 +33,8 @@ input.btn_medium,
 
 .btn_green_steamui,
 [class^="btn_green_"],
-._5b8C30zCFXs- {
+.qkhMGgZoiEA-,
+.LrqeL6o22aQ- {
     padding: 0 !important;
     color: #fff !important;
     text-shadow: unset !important;
@@ -43,13 +44,15 @@ input.btn_medium,
 }
 .btn_green_steamui:hover,
 [class^="btn_green_"]:hover,
-._5b8C30zCFXs-:hover {
+.qkhMGgZoiEA-:hover,
+.LrqeL6o22aQ-:hover {
     background: unset !important;
     background-color: rgb(var(--st-green-hover)) !important;
 }
 .btn_green_steamui span,
 [class^="btn_green_"] span,
-._5b8C30zCFXs- span {
+.qkhMGgZoiEA- span,
+.LrqeL6o22aQ- span {
     background: unset !important;
     background-color: unset !important;
 }

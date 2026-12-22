@@ -2,7 +2,7 @@
     width: 16px;
     height: 16px;
 }
-._7EGqd8bdiXJBd2fj5Hh8r ._2sQtvR60AbFF5UzDwY9hit {
+.lTCTwzSuWec- .geY4Y2WGjNE- {
     width: 16px;
     height: 16px;
     margin: 0;
@@ -18,7 +18,7 @@
 .DialogRoundCheckboxField:hover .DialogRoundCheckboxField_Control:not(.Active) {
     outline: 3px solid rgb(var(--st-color-5));
 }
-._7EGqd8bdiXJBd2fj5Hh8r ._2sQtvR60AbFF5UzDwY9hit:not(._1gKI37LOWj1Df3QSnxvKyF):hover {
+.lTCTwzSuWec- .geY4Y2WGjNE-:not(.o-AemyQqSJI-):hover {
     outline: 3px solid rgb(var(--st-color-5));
 }
 
@@ -47,11 +47,11 @@
 .DialogRoundCheckboxField_Control.Active .DialogRoundCheckboxField_InnerCircle {
     background-color: #fff;
 }
-._7EGqd8bdiXJBd2fj5Hh8r ._2sQtvR60AbFF5UzDwY9hit._1gKI37LOWj1Df3QSnxvKyF {
+.lTCTwzSuWec- .geY4Y2WGjNE-.o-AemyQqSJI- {
     outline-color: rgb(var(--st-accent-1));
     border: 3px solid rgb(var(--st-color-5));
     background-color: #fff;
 }
-._7EGqd8bdiXJBd2fj5Hh8r ._2sQtvR60AbFF5UzDwY9hit._1gKI37LOWj1Df3QSnxvKyF:hover {
+.lTCTwzSuWec- .geY4Y2WGjNE-.o-AemyQqSJI-:hover {
     border: 4px solid rgb(var(--st-color-5));
 }

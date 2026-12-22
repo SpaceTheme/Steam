@@ -525,13 +525,13 @@ const buildUserPanel = () => {
     settingsButton.style.order = '999';
 
     const settingsIconWrapper = document.createElement('div');
-    settingsIconWrapper.className = `${CssClassNames.UserPanel.Button.slice(1)} _3LKQ3S_yqrebeNLF6aeiog`;
+    settingsIconWrapper.className = `${CssClassNames.UserPanel.Button.slice(1)} _-7-qiduVay0-`;
 
     const settingsIcon = document.createElement('svg');
     settingsIcon.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
     settingsIcon.setAttribute('viewBox', '0 0 20 19');
     settingsIcon.setAttribute('fill', 'none');
-    settingsIcon.setAttribute('class', '_34bQcTHo5QKzuujoEyU1tm');
+    settingsIcon.setAttribute('class', 'JWXZwNncFjE-');
 
     settingsIconWrapper.appendChild(settingsIcon);
     settingsButton.appendChild(settingsIconWrapper);

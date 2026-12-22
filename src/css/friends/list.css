@@ -13,11 +13,11 @@
 /*
 ! Avatar
 */
-.friendlist ._3xUpb5DWXPFNcHHIcv-9pe {
+.friendlist .EeWmhKXgAF8- {
     display: none !important;
 }
 
-.friendlist ._3h-QRJGxnVOIExtHD1R0f2 {
+.friendlist .SZjygYPGg9E- {
     opacity: 1 !important;
     box-sizing: border-box !important;
     width: 100% !important;
@@ -26,10 +26,10 @@
     box-shadow: unset !important;
     outline: 3px solid !important;
 }
-.friendlist .CompactFriendsList ._3h-QRJGxnVOIExtHD1R0f2 {
+.friendlist .CompactFriendsList .SZjygYPGg9E- {
     outline-width: 2px !important;
 }
-.friendlist .nibodjvvrm86uCfnnAn4g:has(.avatarFrame) ._3h-QRJGxnVOIExtHD1R0f2 {
+.friendlist .smhvevvCFp8-:has(.avatarFrame) .SZjygYPGg9E- {
     width: 100% !important;
     height: 100% !important;
     border-radius: 0 !important;
@@ -40,7 +40,7 @@
 /*
 ! Name
 */
-.friendlist .nOdcT-MoOaXGePXLyPe0H,
+.friendlist .DiM-YEuAiRQ-,
 .friendlist .playerName {
     margin: 0;
     padding: 0;
@@ -51,13 +51,13 @@
 
 /** Status Colors */
 /*^ Online */
-.friendlist .online .nOdcT-MoOaXGePXLyPe0H,
+.friendlist .online .DiM-YEuAiRQ-,
 .friendlist .online .playerName {
     color: rgb(var(--st-blue)) !important;
 }
 
 /*^ Away/Snooze */
-.friendlist .awayOrSnooze .nOdcT-MoOaXGePXLyPe0H,
+.friendlist .awayOrSnooze .DiM-YEuAiRQ-,
 .friendlist .awayOrSnooze .playerName {
     color: rgb(var(--st-yellow)) !important;
 }
@@ -67,20 +67,20 @@
 }
 
 /*^ Ingame */
-.friendlist .ingame .nOdcT-MoOaXGePXLyPe0H,
+.friendlist .ingame .DiM-YEuAiRQ-,
 .friendlist .ingame .playerName {
     color: rgb(var(--st-green)) !important;
 }
 
 /*^ Offline */
-.friendlist .offline .nOdcT-MoOaXGePXLyPe0H,
+.friendlist .offline .DiM-YEuAiRQ-,
 .friendlist .offline .playerName {
     color: #515151 !important;
 }
 
 
 /** Snooze Icon */
-.friendlist ._1DsumfIa3MlkzUV9EXY5W9 {
+.friendlist .SF1sJnuMqxw- {
     display: none;
 }
 
@@ -88,13 +88,13 @@
 /*
 ! Substatus
 */
-.friendlist ._2Ri005Wg_uXDTa71kdRbcN {
+.friendlist .KzNkmPbkAaI- {
     margin: 0 !important;
     padding: 0;
     color: #969696 !important;
     mask: unset;
 }
-.friendlist .offline ._2Ri005Wg_uXDTa71kdRbcN {
+.friendlist .offline .KzNkmPbkAaI- {
     color: #515151 !important;
 }
 
@@ -141,16 +141,16 @@
 
 
 /** Username */
-.friendlist .currentUserContainer ._1BbOegz8bYL7iPzgYpOgQI {
+.friendlist .currentUserContainer .nBCm-QvuKr8- {
     margin: 0;
 }
 
-.friendlist .currentUserContainer ._4ZTzGZ5TTgFyfw1DcXLXS {
+.friendlist .currentUserContainer .JT7Tc3-HVD8- {
     margin: 0;
 }
 
 /*^ Name */
-.friendlist .currentUserContainer .nOdcT-MoOaXGePXLyPe0H {
+.friendlist .currentUserContainer .DiM-YEuAiRQ- {
     margin: 0;
     padding: 0;
     font-weight: 600;
@@ -409,16 +409,16 @@
 
 
 /** Avatar */
-.friendlist .quickAccessFriends .quickAccessFriend .nibodjvvrm86uCfnnAn4g {
+.friendlist .quickAccessFriends .quickAccessFriend .smhvevvCFp8- {
     width: 42px !important;
     height: 42px !important;
     transform: scale(1) !important;
 }
-.friendlist .quickAccessFriends .quickAccessFriend .nibodjvvrm86uCfnnAn4g:has(.avatarFrame) {
+.friendlist .quickAccessFriends .quickAccessFriend .smhvevvCFp8-:has(.avatarFrame) {
     transform: scale(0.85) !important;
 }
 
-.friendlist .quickAccessFriends .quickAccessFriend ._3h-QRJGxnVOIExtHD1R0f2 {
+.friendlist .quickAccessFriends .quickAccessFriend .SZjygYPGg9E- {
     box-sizing: border-box !important;
     width: 100% !important;
     height: 100% !important;
@@ -447,7 +447,7 @@
 /*
 & Firends List
 */
-.friendlist ._1qeW35auMlJ5pJVNtBC-bF {
+.friendlist .u-hyk5J5tIY- {
     display: none;
 }
 
@@ -625,21 +625,21 @@
 }
 
 /*^ Avatar */
-.friendlist .friendlistListContainer .friend .nibodjvvrm86uCfnnAn4g {
+.friendlist .friendlistListContainer .friend .smhvevvCFp8- {
     padding: 0;
     transform: unset;
 }
-.friendlist .CompactFriendsList .friendlistListContainer .friend .nibodjvvrm86uCfnnAn4g {
+.friendlist .CompactFriendsList .friendlistListContainer .friend .smhvevvCFp8- {
     width: 32px;
     height: 32px;
 }
 
-.friendlist .friendlistListContainer .friend:has(.avatarFrame) ._3h-QRJGxnVOIExtHD1R0f2 {
+.friendlist .friendlistListContainer .friend:has(.avatarFrame) .SZjygYPGg9E- {
     transform: scale(0.8);
 }
 
 /* Frame */
-.friendlist .friendlistListContainer .friend .X_mJE4BYV5StDPwZhSiAu {
+.friendlist .friendlistListContainer .friend ._2KbeoaNSkCU- {
     transform: scale(1);
 }
 

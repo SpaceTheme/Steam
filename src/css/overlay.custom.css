@@ -1,9 +1,9 @@
 /* The overlay windows are separate popups, their styles are imported in regular.css */
-body.QsvsRVwbsApgKt1MhM0fz.DesktopUI {
+body.-HhHG-lwjG4-.DesktopUI {
     background: radial-gradient(#000000aa, #000000ee);
 }
 
-body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
+body.-HhHG-lwjG4-.DesktopUI::after {
     content: "The overlay option is an early experimental, \a please do not make bug reports because of the overlay";
     position: absolute;
     bottom: 16px;
@@ -20,7 +20,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 
 
 
-._3b_pllMxcr_an1aQ5goWvB {
+._8ZdEUsSJfZk- {
     display: flex;
     flex-direction: row-reverse;
     width: 800px;
@@ -37,21 +37,21 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 /*
 & Sidebar
 */
-._1EI98QaSW75zbVd3gxgBfS {
+.XZEwe9qbRcY- {
     position: unset;
     width: 100%;
     margin: 0;
     padding: 0;
 }
 
-._1EI98QaSW75zbVd3gxgBfS ._3OzkVrQFFPv0aV41N4MrHV {
+.XZEwe9qbRcY- .l0j46SFqDDI- {
     position: unset;
     height: 100%;
     justify-content: unset;
 }
 
 
-._1EI98QaSW75zbVd3gxgBfS ._3OzkVrQFFPv0aV41N4MrHV .fbu3l7kPiBeb3EKCjIb8n {
+.XZEwe9qbRcY- .l0j46SFqDDI- .ObVX0lPurkw- {
     overflow: auto;
     position: unset;
     flex: unset;
@@ -63,7 +63,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-1));
 }
-._1EI98QaSW75zbVd3gxgBfS ._3OzkVrQFFPv0aV41N4MrHV .fbu3l7kPiBeb3EKCjIb8n::-webkit-scrollbar {
+.XZEwe9qbRcY- .l0j46SFqDDI- .ObVX0lPurkw-::-webkit-scrollbar {
     display: none;
 }
 
@@ -71,17 +71,17 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 /*
 ! Items
 */
-._3OzkVrQFFPv0aV41N4MrHV .fbu3l7kPiBeb3EKCjIb8n ._3ZLaTxSHxeGcoKlIy_-Z0L {
+.l0j46SFqDDI- .ObVX0lPurkw- .-FZZ36f15k8- {
     margin: 0;
     border-radius: 100%;
     background-color: rgb(var(--st-color-5));
 }
-._3OzkVrQFFPv0aV41N4MrHV .fbu3l7kPiBeb3EKCjIb8n ._3ZLaTxSHxeGcoKlIy_-Z0L._1BXjK5v8XI_SEhGola5ftn {
+.l0j46SFqDDI- .ObVX0lPurkw- .-FZZ36f15k8-.KbOXXb3oaVo- {
     border-radius: calc(var(--st-border-radius) * 2);
 }
 
 /* Minimize windows (overlay.js turns a copy of it into the home button) and the windows that live in home */
-._3OzkVrQFFPv0aV41N4MrHV .fbu3l7kPiBeb3EKCjIb8n > :is(:last-child, :has(> :is(.GameOverview, .Notes))) {
+.l0j46SFqDDI- .ObVX0lPurkw- > :is(:last-child, :has(> :is(.GameOverview, .Notes))) {
     display: none;
 }
 
@@ -90,7 +90,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 /*
 & Main/Home
 */
-.fi6UDkxJq66MLo2z9wabQ {
+._5WeQYVbKKuQ- {
     position: relative;
     gap: 12px;
     flex-direction: column;
@@ -106,18 +106,18 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 /*
 ! Back to Game
 */
-.fi6UDkxJq66MLo2z9wabQ ._2uM3ouyTdzAtXR3ffa7oRg {
+._5WeQYVbKKuQ- .fdFBCWalE5A- {
     position: absolute;
     right: calc(-12px + -221px + -16px);
 }
 
-.fi6UDkxJq66MLo2z9wabQ ._2uM3ouyTdzAtXR3ffa7oRg ._2LJMRr1_5XUK4wlt7YMyPi {
+._5WeQYVbKKuQ- .fdFBCWalE5A- .ukusNg84-5c- {
     gap: 12px;
     flex-direction: row-reverse;
 }
 
 /* Button */
-.fi6UDkxJq66MLo2z9wabQ ._2uM3ouyTdzAtXR3ffa7oRg ._2LJMRr1_5XUK4wlt7YMyPi .mh8m9p4PBg_Qrev1bfTzc {
+._5WeQYVbKKuQ- .fdFBCWalE5A- .ukusNg84-5c- .Fll5d6VIcjQ- {
     margin: 0;
     outline: 2px solid rgb(var(--st-color-5)) !important;
     border-radius: var(--st-border-radius);
@@ -125,7 +125,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 }
 
 /* Text */
-.fi6UDkxJq66MLo2z9wabQ ._2uM3ouyTdzAtXR3ffa7oRg ._2LJMRr1_5XUK4wlt7YMyPi ._2EuLvYoO3iAtbpE0XEao8d {
+._5WeQYVbKKuQ- .fdFBCWalE5A- .ukusNg84-5c- ._02s34cKbqgg- {
     margin: 0;
     text-align: left;
 }
@@ -134,7 +134,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 /*
 ! Logo Banner
 */
-.fi6UDkxJq66MLo2z9wabQ .iu7jaxFxWk1sYge_kwKmz._3KwfoP3QLtY80hx0gtZBZ4 {
+._5WeQYVbKKuQ- .uFoIjcHrZTU-.HAU7bQn3Z9c- {
     order: -1;
     display: flex;
     flex: none;
@@ -151,7 +151,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 }
 
 
-.fi6UDkxJq66MLo2z9wabQ .iu7jaxFxWk1sYge_kwKmz._3KwfoP3QLtY80hx0gtZBZ4 ._3d_bT685lnWotXxgzKW6am {
+._5WeQYVbKKuQ- .uFoIjcHrZTU-.HAU7bQn3Z9c- .dinkfHEjtCU- {
     max-width: 400px;
     max-height: 160px;
 }
@@ -160,7 +160,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 /*
 ! Time, Date & Playtime & Exit Game
 */
-.fi6UDkxJq66MLo2z9wabQ .vCykYvbW9JAoUuOZK3L8M {
+._5WeQYVbKKuQ- .E7SNe9vaRLw- {
     position: relative;
     justify-content: flex-start;
     align-items: center;
@@ -174,7 +174,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 
 
 /* Home, overlay.js puts each home window on its slot */
-.fi6UDkxJq66MLo2z9wabQ .vCykYvbW9JAoUuOZK3L8M .st-overlay-home {
+._5WeQYVbKKuQ- .E7SNe9vaRLw- .st-overlay-home {
     display: grid;
     grid-template:
         "overview" 1fr
@@ -188,7 +188,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 
 
 /* Time */
-.fi6UDkxJq66MLo2z9wabQ .vCykYvbW9JAoUuOZK3L8M ._2gQ69IwRa_DeSORPxG5wu0 {
+._5WeQYVbKKuQ- .E7SNe9vaRLw- .I0kTq1zQvcc- {
     font-size: 62px;
     line-height: 62px;
 }
@@ -203,13 +203,13 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 
 
 /* Exit Game */
-.fi6UDkxJq66MLo2z9wabQ .vCykYvbW9JAoUuOZK3L8M .BoygotvcKo4DC4dSix8G3 {
+._5WeQYVbKKuQ- .E7SNe9vaRLw- .uWrnFHQrZ1I- {
     position: absolute;
     bottom: 16px;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-1));
     filter: none;
 }
-.fi6UDkxJq66MLo2z9wabQ .vCykYvbW9JAoUuOZK3L8M .BoygotvcKo4DC4dSix8G3:hover {
+._5WeQYVbKKuQ- .E7SNe9vaRLw- .uWrnFHQrZ1I-:hover {
     background-color: rgb(var(--st-red));
 }

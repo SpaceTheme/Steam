@@ -34,7 +34,7 @@
 }
 
 
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh {
+.market_listing_iteminfo .oln6i1TGpO0- {
     gap: 12px;
     padding: 12px;
     border-radius: var(--st-border-radius);
@@ -43,7 +43,7 @@
 
 
 /** Image */
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3ugvZ2nny7eChIYJuwKYO- {
+.market_listing_iteminfo .oln6i1TGpO0- .pMmT9Mc1hok- {
     aspect-ratio: 1 / 1;
     flex-grow: unset;
     width: 240px;
@@ -58,18 +58,18 @@
     box-shadow: unset !important;
 }
 
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3ugvZ2nny7eChIYJuwKYO- ._1u7tlq5OcUVR8p7-ic_ZVw {
+.market_listing_iteminfo .oln6i1TGpO0- .pMmT9Mc1hok- .sa-yPhXDpWI- {
     justify-content: center;
     width: -webkit-fill-available;
     height: -webkit-fill-available;
 }
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3ugvZ2nny7eChIYJuwKYO- ._1u7tlq5OcUVR8p7-ic_ZVw img {
+.market_listing_iteminfo .oln6i1TGpO0- .pMmT9Mc1hok- .sa-yPhXDpWI- img {
     overflow: hidden;
 }
 
 
 /** Title, Game & Infos */
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3AocqvUfA7f6sPEQVWiDCC {
+.market_listing_iteminfo .oln6i1TGpO0- .BfBoDdNJ2hc- {
     display: grid;
     grid-template-areas:
         "title info"
@@ -80,19 +80,19 @@
 }
 
 /*^ Title */
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3AocqvUfA7f6sPEQVWiDCC .R1W-zMFN4WGw9JK48Yqez {
+.market_listing_iteminfo .oln6i1TGpO0- .BfBoDdNJ2hc- .CGvKhlGPwmI- {
     grid-area: title;
     font-size: 26px;
     font-weight: 600;
     line-height: 26px;
 }
 
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3AocqvUfA7f6sPEQVWiDCC .R1W-zMFN4WGw9JK48Yqez .f6hU22EA7Z8peFWZVBJU {
+.market_listing_iteminfo .oln6i1TGpO0- .BfBoDdNJ2hc- .CGvKhlGPwmI- .oDEFTUumdv8- {
     color: #fff !important;
 }
 
 /*^ Game */
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3AocqvUfA7f6sPEQVWiDCC ._3KiTPfFvdkPH6ixij56nVM {
+.market_listing_iteminfo .oln6i1TGpO0- .BfBoDdNJ2hc- .xTWnfrOQ1MU- {
     grid-area: game;
     width: fit-content;
     height: fit-content;
@@ -102,17 +102,17 @@
 }
 
 /* Icon */
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3AocqvUfA7f6sPEQVWiDCC ._3KiTPfFvdkPH6ixij56nVM ._3LTPlbh1oIRZyLjujpw83H {
+.market_listing_iteminfo .oln6i1TGpO0- .BfBoDdNJ2hc- .xTWnfrOQ1MU- ._3LTPlbh1oIRZyLjujpw83H {
     border-radius: var(--st-border-radius);
 }
 
 /* Text */
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3AocqvUfA7f6sPEQVWiDCC ._3KiTPfFvdkPH6ixij56nVM ._1maNP9UvDekHzld1kwwQnw {
+.market_listing_iteminfo .oln6i1TGpO0- .BfBoDdNJ2hc- .xTWnfrOQ1MU- .La-YYLx2qY0- {
     line-height: 14px;
 }
 
 /*^ Info */
-.market_listing_iteminfo .ja5o2GZTopxfGJArsZgFh ._3AocqvUfA7f6sPEQVWiDCC>._3JCkAyd9cnB90tRcDLPp4W[style="--direction: column;"] {
+.market_listing_iteminfo .oln6i1TGpO0- .BfBoDdNJ2hc->.Bj8vGJI7AGo-[style="--direction: column;"] {
     grid-area: info;
     justify-content: center;
     align-items: center;

@@ -2,10 +2,10 @@ import { waitForElement, createContainerTracker } from './utils.js';
 
 // Move setting option input element into the title element for better styling
 async function moveSettingsOptions() {
-    const listSelector = '.aFxOaYcllWYkCfVYQJFs0, .MillenniumDesktopSidebar_EditorContent';
-    const cardSelector = '.eKmEXJCm_lgme24Fp_HWt';
-    const elementSelector = '.PSZtxj2h3MlyYv-c9dgke, ._2tALpM7z8naXJ35Pp5fNAG > ._1aw7cA3mAZfWt8idAlVJWi';
-    const titleSelector = '._2VcTlXFC64Jtg9gvtT6cmY';
+    const listSelector = '.q-pyGixKnr0-, .MillenniumDesktopSidebar_EditorContent';
+    const cardSelector = '.kwxrGJQL5-4-';
+    const elementSelector = '.VG45c-H2PHw-, .KCUAMncpiAg- > .d9idqOcUtlU-';
+    const titleSelector = '.bQjqavPfRH4-';
     
     const moveElements = () => {
         const lists = document.querySelectorAll(listSelector);

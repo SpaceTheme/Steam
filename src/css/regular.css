@@ -55,15 +55,15 @@ div.ModalPosition_TopBar {
 }
 
 /* Docked overlay windows stay where overlay.js puts them, only pinned ones can be dragged and resized */
-.st-overlay-window:not(:has(._3EcEdRFCaMHk3xQ16qirtm._1dJ6yrpvLYTTBOt2IhFPua)) :is(.title-area, .title-area-children) {
+.st-overlay-window:not(:has(.NqV-KkxW8Ao-.TgE3m4gogBk-)) :is(.title-area, .title-area-children) {
     -webkit-app-region: no-drag;
 }
 /* visibility, not display: Steam sizes the native grip from this element's position */
-.st-overlay-window:not(:has(._3EcEdRFCaMHk3xQ16qirtm._1dJ6yrpvLYTTBOt2IhFPua)) .window_resize_grip {
+.st-overlay-window:not(:has(.NqV-KkxW8Ao-.TgE3m4gogBk-)) .window_resize_grip {
     visibility: hidden;
 }
 /* Windows that size themselves to their content fill their spot instead */
-.st-overlay-window:not(:has(._3EcEdRFCaMHk3xQ16qirtm._1dJ6yrpvLYTTBOt2IhFPua)) .PopupFullWindow.FitToContent {
+.st-overlay-window:not(:has(.NqV-KkxW8Ao-.TgE3m4gogBk-)) .PopupFullWindow.FitToContent {
     width: 100%;
     height: 100%;
 }

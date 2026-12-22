@@ -18,9 +18,9 @@ html.web_chat_frame body,
 }
 
 
-._3few7361SOf4k_YuKCmM62.MzjwfxXSiSauz8kyEuhYO,
-._2sssIwe0duyIrFvat2oXzH,
-.DialogContent._DialogLayout:not(.CFTLX2wIKOK3hNV-fS7_V),
+.Jt-Se-c8I-4-.MzjwfxXSiSauz8kyEuhYO,
+.mORFK1ZCuIg-,
+.DialogContent._DialogLayout:not(.rLxoT9L8pa8-),
 html .MillenniumSettings {
     gap: 16px;
     width: -webkit-fill-available !important;
@@ -35,9 +35,9 @@ html .MillenniumSettings {
 /*
 ! Titel
 */
-._2rjVTGz8aLvqOdz5v2gq5C,
+.HDo1-kQMln0-,
 ._2Nmun5feXmM6VdoGKSPapp,
-.DialogContent:not(.CFTLX2wIKOK3hNV-fS7_V) .DialogHeader {
+.DialogContent:not(.rLxoT9L8pa8-) .DialogHeader {
     position: absolute;
     top: -22px;
     left: 0;
@@ -50,7 +50,7 @@ html .MillenniumSettings {
     text-transform: none;
     color: #969696;
 }
-.DialogContent:not(.CFTLX2wIKOK3hNV-fS7_V) .DialogHeader>.DialogHeader {
+.DialogContent:not(.rLxoT9L8pa8-) .DialogHeader>.DialogHeader {
     top: 0;
 }
 
@@ -58,52 +58,52 @@ html .MillenniumSettings {
 /*
 ! Sidebar
 */
-body ._2kwFFHckg8jvnwJfg9-la8 {
+body .OrbQbwXDhqM- {
     min-height: unset !important;
     padding: 0;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-2));
 }
 
-body ._2kwFFHckg8jvnwJfg9-la8 ._18QCu-7MTzd51UpVbYysDy {
+body .OrbQbwXDhqM- .dJXaNmBy-Ag- {
     gap: 2px;
     padding: 6px;
 }
 
 
 /** Button */
-body ._2kwFFHckg8jvnwJfg9-la8 ._18QCu-7MTzd51UpVbYysDy ._1-vlriAtKYDViAEunue4VO {
+body .OrbQbwXDhqM- .dJXaNmBy-Ag- .rB0bL-tvRQQ- {
     gap: 6px;
     padding: 6px 12px;
     border-radius: var(--st-border-radius);
 }
-body ._2kwFFHckg8jvnwJfg9-la8 ._18QCu-7MTzd51UpVbYysDy ._1-vlriAtKYDViAEunue4VO:hover:not(._2DpXjzK3WWsOtUWUrcuOG7) {
+body .OrbQbwXDhqM- .dJXaNmBy-Ag- .rB0bL-tvRQQ-:hover:not(.mSrabfQ3MsQ-) {
     color: #b8bcbf;
     background-color: rgb(var(--st-color-4));
 }
-body ._2kwFFHckg8jvnwJfg9-la8 ._18QCu-7MTzd51UpVbYysDy ._1-vlriAtKYDViAEunue4VO._2DpXjzK3WWsOtUWUrcuOG7 {
+body .OrbQbwXDhqM- .dJXaNmBy-Ag- .rB0bL-tvRQQ-.mSrabfQ3MsQ- {
     color: #fff !important;
     background-color: rgb(var(--st-color-3));
 }
 
 /*^ Icon */
-body ._2kwFFHckg8jvnwJfg9-la8 ._18QCu-7MTzd51UpVbYysDy ._1-vlriAtKYDViAEunue4VO ._1rD8X96FdnksZLvRRlEiCR {
+body .OrbQbwXDhqM- .dJXaNmBy-Ag- .rB0bL-tvRQQ- .JQcvLkhr-Qg- {
     width: 18px;
     height: 18px;
     margin: 0;
 }
-body ._2kwFFHckg8jvnwJfg9-la8 ._18QCu-7MTzd51UpVbYysDy ._1-vlriAtKYDViAEunue4VO:hover:not(._2DpXjzK3WWsOtUWUrcuOG7) ._1rD8X96FdnksZLvRRlEiCR {
+body .OrbQbwXDhqM- .dJXaNmBy-Ag- .rB0bL-tvRQQ-:hover:not(.mSrabfQ3MsQ-) .JQcvLkhr-Qg- {
     color: #b8bcbf;
 }
 
 /*^ Text */
-body ._2kwFFHckg8jvnwJfg9-la8 ._18QCu-7MTzd51UpVbYysDy ._1-vlriAtKYDViAEunue4VO._2DpXjzK3WWsOtUWUrcuOG7 ._2PPbMrzl8PKBwpkjYs9b0i {
+body .OrbQbwXDhqM- .dJXaNmBy-Ag- .rB0bL-tvRQQ-.mSrabfQ3MsQ- .E3HjqSjUVtk- {
     font-weight: 600;
 }
 
 
 /** Divider */
-body ._2kwFFHckg8jvnwJfg9-la8 ._18QCu-7MTzd51UpVbYysDy ._1Hye7o1wYIfc9TE9QKRW4T {
+body .OrbQbwXDhqM- .dJXaNmBy-Ag- .hMFxgFd052k- {
     height: 3px;
     margin: 0 12px;
     border-radius: var(--st-border-radius);
@@ -213,18 +213,18 @@ body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .DialogControlsSe
     border-bottom-right-radius: var(--st-border-radius);
 }
 /* Items wrapped in a div inside sections (e.g. collapsible options) */
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .DialogControlsSection > div:not(.Panel):has(> .eKmEXJCm_lgme24Fp_HWt) {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .DialogControlsSection > div:not(.Panel):has(> .kwxrGJQL5-4-) {
     margin: 0;
     padding: 0;
     background: none;
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .DialogControlsSection > div:not(.Panel) > .eKmEXJCm_lgme24Fp_HWt {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .DialogControlsSection > div:not(.Panel) > .kwxrGJQL5-4- {
     margin: -1px 0 0 !important;
     padding: 0 12px 6px !important;
     background-color: rgb(var(--st-color-2));
     transform: unset;
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .DialogControlsSection > div:not(.Panel):last-child > .eKmEXJCm_lgme24Fp_HWt:last-child {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .DialogControlsSection > div:not(.Panel):last-child > .kwxrGJQL5-4-:last-child {
     margin-bottom: 12px !important;
     padding-bottom: 12px !important;
     border-bottom-left-radius: var(--st-border-radius);
@@ -240,42 +240,42 @@ body .DialogBody > .Panel:has(> .DialogControlsSection) {
 }
 
 /*^ Section description */
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .DialogControlsSection ._3w92Ej5Kq7nbt5WACQ6jwI {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .DialogControlsSection .vCt9tDip4fg- {
     margin: -1px 0 0;
     padding: 0 12px 6px;
     background-color: rgb(var(--st-color-2));
 }
 
 /*^ Dialog control items */
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG ._2VcTlXFC64Jtg9gvtT6cmY {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg- .bQjqavPfRH4- {
     position: relative;
     padding: 12px 12px 1px;
     border-top-left-radius: var(--st-border-radius);
     border-top-right-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-3));
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG:not(:has(> ._1W1to_azoBRG95oNAFpf9Q)) ._2VcTlXFC64Jtg9gvtT6cmY {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg-:not(:has(> ._7IQ7dO6JJsQ-)) .bQjqavPfRH4- {
     padding: 12px;
     border-bottom-left-radius: var(--st-border-radius);
     border-bottom-right-radius: var(--st-border-radius);
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG ._2VcTlXFC64Jtg9gvtT6cmY:has(.SliderControlPanelGroup) {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg- .bQjqavPfRH4-:has(.SliderControlPanelGroup) {
     flex-direction: column;
     gap: 0;
     align-items: unset;
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG ._2VcTlXFC64Jtg9gvtT6cmY:has(.SliderControlPanelGroup) :is(.PSZtxj2h3MlyYv-c9dgke, ._1aw7cA3mAZfWt8idAlVJWi, ._2o2fXzn99OddeqZMjbDuxQ, .SliderControlPanelGroup) {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg- .bQjqavPfRH4-:has(.SliderControlPanelGroup) :is(.VG45c-H2PHw-, .d9idqOcUtlU-, .BS96L19566Q-, .SliderControlPanelGroup) {
     flex: 1;
     width: 100%;
     max-width: none;
 }
 
 /* Title */
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG ._2VcTlXFC64Jtg9gvtT6cmY ._3jMlJm4PQCA8SfNlUR99Fo {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg- .bQjqavPfRH4- .ApdBYSq-TZo- {
     font-weight: 500;
 }
 
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG > ._1W1to_azoBRG95oNAFpf9Q {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg- > ._7IQ7dO6JJsQ- {
     margin: -1px 0 0;
     padding: 6px 12px 12px;
     border-bottom-left-radius: var(--st-border-radius);
@@ -284,30 +284,30 @@ body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24F
 }
 
 /* Slider items with description */
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt._37xzVt6arvEzyNdW5GxK8f ._2tALpM7z8naXJ35Pp5fNAG {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4-._9pFiF1gbI9o- .KCUAMncpiAg- {
     gap: 0;
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt._37xzVt6arvEzyNdW5GxK8f ._2tALpM7z8naXJ35Pp5fNAG ._2VcTlXFC64Jtg9gvtT6cmY {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4-._9pFiF1gbI9o- .KCUAMncpiAg- .bQjqavPfRH4- {
     margin: 0;
 }
 
 /* Radio groups */
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2VcTlXFC64Jtg9gvtT6cmY ._2yIYlyTI_p0fKMvIIjaAwC,
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2VcTlXFC64Jtg9gvtT6cmY ._2yIYlyTI_p0fKMvIIjaAwC > .Panel,
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2VcTlXFC64Jtg9gvtT6cmY .Shared_Radio_Group {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .bQjqavPfRH4- .h5Tx5Mqlugc-,
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .bQjqavPfRH4- .h5Tx5Mqlugc- > .Panel,
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .bQjqavPfRH4- .Shared_Radio_Group {
     margin: 0;
     padding: 0;
 }
 
 /* Items without title (e.g. microphone test, remote play presets) */
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG:empty {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg-:empty {
     display: none;
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt:has(> .PSZtxj2h3MlyYv-c9dgke) {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4-:has(> .VG45c-H2PHw-) {
     display: flex !important;
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt > .PSZtxj2h3MlyYv-c9dgke,
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG:not(:has(> ._2VcTlXFC64Jtg9gvtT6cmY)) > ._1aw7cA3mAZfWt8idAlVJWi {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- > .VG45c-H2PHw-,
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg-:not(:has(> .bQjqavPfRH4-)) > .d9idqOcUtlU- {
     flex: 1 1 100% !important;
     box-sizing: border-box;
     width: 100% !important;
@@ -319,19 +319,19 @@ body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24F
 }
 
 /*^ Button groups (e.g. remote play presets) */
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG:not(:has(> ._2VcTlXFC64Jtg9gvtT6cmY)) > ._1aw7cA3mAZfWt8idAlVJWi ._2o2fXzn99OddeqZMjbDuxQ,
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG:not(:has(> ._2VcTlXFC64Jtg9gvtT6cmY)) > ._1aw7cA3mAZfWt8idAlVJWi ._2XSsNSGcWjGZ6z3fvqaRd5 {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg-:not(:has(> .bQjqavPfRH4-)) > .d9idqOcUtlU- .BS96L19566Q-,
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg-:not(:has(> .bQjqavPfRH4-)) > .d9idqOcUtlU- .nXfSwUfMNG0- {
     flex: 1 1 100% !important;
     width: 100% !important;
     max-width: none !important;
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG:not(:has(> ._2VcTlXFC64Jtg9gvtT6cmY)) > ._1aw7cA3mAZfWt8idAlVJWi ._2XSsNSGcWjGZ6z3fvqaRd5 ._2LQjjxR3ZOcEZU73abIsw- {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg-:not(:has(> .bQjqavPfRH4-)) > .d9idqOcUtlU- .nXfSwUfMNG0- .-Bhx7w1DZSA- {
     flex: 1 1 0 !important;
     width: auto !important;
     min-width: 0 !important;
     max-width: none !important;
 }
-body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24Fp_HWt ._2tALpM7z8naXJ35Pp5fNAG:not(:has(> ._2VcTlXFC64Jtg9gvtT6cmY)) > ._1aw7cA3mAZfWt8idAlVJWi ._2XSsNSGcWjGZ6z3fvqaRd5 ._2LQjjxR3ZOcEZU73abIsw- .DialogButton {
+body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KCUAMncpiAg-:not(:has(> .bQjqavPfRH4-)) > .d9idqOcUtlU- .nXfSwUfMNG0- .-Bhx7w1DZSA- .DialogButton {
     width: 100% !important;
     min-width: 0 !important;
     max-width: none !important;
@@ -353,7 +353,7 @@ body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .eKmEXJCm_lgme24F
 /*
 ! Text
 */
-body.DialogContent_InnerWidth ._2Se5JD_UkWeIyaZiXXmxDD .DialogBodyText {
+body.DialogContent_InnerWidth .fb22o7-xTKE- .DialogBodyText {
     margin-bottom: 12px;
     font-weight: 500;
     line-height: 16px;

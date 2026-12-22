@@ -1,25 +1,25 @@
-._1rDh5rXSFZJOqCa4UpnI4z:has(.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]) {
+.XE0-5ReyAJc-:has(.HlxcAb-IEBU-[style*="display: none;"]) {
     flex-direction: unset;
 }
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"] {
+.HlxcAb-IEBU-[style*="display: none;"] {
     display: flex !important;
 }
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"] ._9sPoVBFyE_vE87mnZJ5aB {
+.HlxcAb-IEBU-[style*="display: none;"] .uht8-6ZJUF0- {
     min-width: calc(100% - 4px - 12px);
 }
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"] ._3BFcmjAaMyP6GTPwc0VyWi {
+.HlxcAb-IEBU-[style*="display: none;"] .OnJ8dHEJeWk- {
     display: none;
 }
 
 
 
-._1rDh5rXSFZJOqCa4UpnI4z {
+.XE0-5ReyAJc- {
     overflow: unset;
 }
 
 
 
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"] {
+.HlxcAb-IEBU-[style*="display: none;"] {
     overflow: hidden;
     max-width: 0 !important;
     min-width: 0 !important;
@@ -29,21 +29,21 @@
     transition: all .2s ease-in-out;
 }
 
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]:is(:hover, :active),
-body:has(._3cykd-VfN_xBxf3Qxriccm:is(:hover, :focus-within)) .RGNMWtyj73_-WdhflrmuY[style*="display: none;"],
-body:has(._1_yS5UP7el0aN4vntx3dx:is(:hover, :focus-within)) .RGNMWtyj73_-WdhflrmuY[style*="display: none;"] {
+.HlxcAb-IEBU-[style*="display: none;"]:is(:hover, :active),
+body:has(.lTKivHuJlDM-:is(:hover, :focus-within)) .HlxcAb-IEBU-[style*="display: none;"],
+body:has(.DzHIT5Uwdts-:is(:hover, :focus-within)) .HlxcAb-IEBU-[style*="display: none;"] {
     padding-left: 16px;
     min-width: max(272px, calc(var(--st-sidebar-width, 0px) + 16px)) !important;
 }
 
 /* Follow the mouse directly while resizing */
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]:active {
+.HlxcAb-IEBU-[style*="display: none;"]:active {
     transition: none;
 }
 
 
 
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]::after {
+.HlxcAb-IEBU-[style*="display: none;"]::after {
     content: "\e74a";
     opacity: 1;
     position: absolute;
@@ -61,22 +61,22 @@ body:has(._1_yS5UP7el0aN4vntx3dx:is(:hover, :focus-within)) .RGNMWtyj73_-Wdhflrm
     -webkit-font-smoothing: antialiased;
 }
 
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]:is(:hover, :active)::after,
-body:has(._3cykd-VfN_xBxf3Qxriccm:is(:hover, :focus-within)) .RGNMWtyj73_-WdhflrmuY[style*="display: none;"]::after,
-body:has(._1_yS5UP7el0aN4vntx3dx:is(:hover, :focus-within)) .RGNMWtyj73_-WdhflrmuY[style*="display: none;"]::after {
+.HlxcAb-IEBU-[style*="display: none;"]:is(:hover, :active)::after,
+body:has(.lTKivHuJlDM-:is(:hover, :focus-within)) .HlxcAb-IEBU-[style*="display: none;"]::after,
+body:has(.DzHIT5Uwdts-:is(:hover, :focus-within)) .HlxcAb-IEBU-[style*="display: none;"]::after {
     opacity: 0;
 }
 
 
 /* Hide the content while collapsed, otherwise parts of it overflow into the visible edge */
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"] > * {
+.HlxcAb-IEBU-[style*="display: none;"] > * {
     visibility: hidden;
     transition: visibility 0s .2s;
 }
 
-.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]:is(:hover, :active) > *,
-body:has(._3cykd-VfN_xBxf3Qxriccm:is(:hover, :focus-within)) .RGNMWtyj73_-WdhflrmuY[style*="display: none;"] > *,
-body:has(._1_yS5UP7el0aN4vntx3dx:is(:hover, :focus-within)) .RGNMWtyj73_-WdhflrmuY[style*="display: none;"] > * {
+.HlxcAb-IEBU-[style*="display: none;"]:is(:hover, :active) > *,
+body:has(.lTKivHuJlDM-:is(:hover, :focus-within)) .HlxcAb-IEBU-[style*="display: none;"] > *,
+body:has(.DzHIT5Uwdts-:is(:hover, :focus-within)) .HlxcAb-IEBU-[style*="display: none;"] > * {
     visibility: visible;
     transition-delay: 0s;
 }
@@ -87,18 +87,18 @@ body:has(._1_yS5UP7el0aN4vntx3dx:is(:hover, :focus-within)) .RGNMWtyj73_-Wdhflrm
 & Userpanel and downloadbar
 */
 /* Only visible with the expanded sidebar, otherwise a part of them shows at the window edge */
-body:has(.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]) ._3cykd-VfN_xBxf3Qxriccm,
-body:has(.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]) ._1_yS5UP7el0aN4vntx3dx {
+body:has(.HlxcAb-IEBU-[style*="display: none;"]) .lTKivHuJlDM-,
+body:has(.HlxcAb-IEBU-[style*="display: none;"]) .DzHIT5Uwdts- {
     opacity: 0;
     transition: opacity .2s ease-in-out;
 }
 
-body:has(.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]:is(:hover, :active)) ._3cykd-VfN_xBxf3Qxriccm,
-body:has(.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]:is(:hover, :active)) ._1_yS5UP7el0aN4vntx3dx,
-body:has(._3cykd-VfN_xBxf3Qxriccm:is(:hover, :focus-within)) ._3cykd-VfN_xBxf3Qxriccm,
-body:has(._3cykd-VfN_xBxf3Qxriccm:is(:hover, :focus-within)) ._1_yS5UP7el0aN4vntx3dx,
-body:has(._1_yS5UP7el0aN4vntx3dx:is(:hover, :focus-within)) ._3cykd-VfN_xBxf3Qxriccm,
-body:has(._1_yS5UP7el0aN4vntx3dx:is(:hover, :focus-within)) ._1_yS5UP7el0aN4vntx3dx {
+body:has(.HlxcAb-IEBU-[style*="display: none;"]:is(:hover, :active)) .lTKivHuJlDM-,
+body:has(.HlxcAb-IEBU-[style*="display: none;"]:is(:hover, :active)) .DzHIT5Uwdts-,
+body:has(.lTKivHuJlDM-:is(:hover, :focus-within)) .lTKivHuJlDM-,
+body:has(.lTKivHuJlDM-:is(:hover, :focus-within)) .DzHIT5Uwdts-,
+body:has(.DzHIT5Uwdts-:is(:hover, :focus-within)) .lTKivHuJlDM-,
+body:has(.DzHIT5Uwdts-:is(:hover, :focus-within)) .DzHIT5Uwdts- {
     opacity: 1;
 }
 
@@ -108,21 +108,21 @@ body:has(._1_yS5UP7el0aN4vntx3dx:is(:hover, :focus-within)) ._1_yS5UP7el0aN4vntx
 & Sidebar on right
 */
 @container style(--st-option-sidebarOnRight: on) {
-    .RGNMWtyj73_-WdhflrmuY[style*="display: none;"] {
+    .HlxcAb-IEBU-[style*="display: none;"] {
         margin-right: -16px;
         margin-left: 0;
         padding-right: 16px;
         padding-left: 0;
     }
 
-    .RGNMWtyj73_-WdhflrmuY[style*="display: none;"]:is(:hover, :active),
-    body:has(._3cykd-VfN_xBxf3Qxriccm:is(:hover, :focus-within)) .RGNMWtyj73_-WdhflrmuY[style*="display: none;"],
-    body:has(._1_yS5UP7el0aN4vntx3dx:is(:hover, :focus-within)) .RGNMWtyj73_-WdhflrmuY[style*="display: none;"] {
+    .HlxcAb-IEBU-[style*="display: none;"]:is(:hover, :active),
+    body:has(.lTKivHuJlDM-:is(:hover, :focus-within)) .HlxcAb-IEBU-[style*="display: none;"],
+    body:has(.DzHIT5Uwdts-:is(:hover, :focus-within)) .HlxcAb-IEBU-[style*="display: none;"] {
         padding-right: 16px;
         padding-left: 0;
     }
 
-    .RGNMWtyj73_-WdhflrmuY[style*="display: none;"]::after {
+    .HlxcAb-IEBU-[style*="display: none;"]::after {
         margin-left: -6px;
     }
 }

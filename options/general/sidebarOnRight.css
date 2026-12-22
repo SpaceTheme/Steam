@@ -2,7 +2,7 @@
     --st-option-sidebarOnRight: on;
 }
 
-._1rDh5rXSFZJOqCa4UpnI4z ._3xRRJfD2xy95i9NhJxLTp0 {
+.XE0-5ReyAJc- .vkanknXlxnc- {
     flex-direction: row-reverse;
 }
 
@@ -11,12 +11,12 @@
 /*
 & Downloads page
 */
-._1rDh5rXSFZJOqCa4UpnI4z .RGNMWtyj73_-WdhflrmuY:not([style*="display: none;"]):has(> .st-downloads-sidebar) {
+.XE0-5ReyAJc- .HlxcAb-IEBU-:not([style*="display: none;"]):has(> .st-downloads-sidebar) {
     flex-direction: row-reverse;
 }
 
 /* Store page opened from the downloads page: no row-reverse, it would move the hover arrow out of view */
-._1rDh5rXSFZJOqCa4UpnI4z .RGNMWtyj73_-WdhflrmuY[style*="display: none;"] > .st-downloads-sidebar + ._276E6ijBpjMA2_iTxNhhjc {
+.XE0-5ReyAJc- .HlxcAb-IEBU-[style*="display: none;"] > .st-downloads-sidebar + .O6-bj2KvXcU- {
     order: -1;
 }
 
@@ -25,7 +25,7 @@
 /*
 & When storepage is open
 */
-._1rDh5rXSFZJOqCa4UpnI4z:has(.RGNMWtyj73_-WdhflrmuY[style*="display: none;"]) {
+.XE0-5ReyAJc-:has(.HlxcAb-IEBU-[style*="display: none;"]) {
     flex-direction: row-reverse !important;
 }
 
@@ -37,12 +37,12 @@
 /*
 ! Downloadbar
 */
-._1_yS5UP7el0aN4vntx3dx:has(.wi0pDywRgOCxhG7OqQNaA) {
+.DzHIT5Uwdts-:has(.oJVG4u0yhBE-) {
     right: 16px !important;
     left: unset !important;
 }
 @container style(--st-option-alwaysShowDownloadbar: on) {
-    ._1_yS5UP7el0aN4vntx3dx {
+    .DzHIT5Uwdts- {
         right: 16px !important;
         left: unset !important;
     }
@@ -52,7 +52,7 @@
 /*
 ! Userpanel
 */
-._3cykd-VfN_xBxf3Qxriccm {
+.lTKivHuJlDM- {
     right: 16px !important;
     left: unset !important;
 }

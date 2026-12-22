@@ -6,7 +6,7 @@
 /*
 & Navbar
 */
-#points_shop_root ._3M7bfuSoa6JGmxA1QmgvE- {
+#points_shop_root .HUGDjnrH1Co- {
     width: auto;
     min-height: unset;
     margin: 16px 16px 0;
@@ -15,7 +15,7 @@
     background-color: rgb(var(--st-color-2));
 }
 
-#points_shop_root ._3M7bfuSoa6JGmxA1QmgvE- ._4eFAqSzIMV3tIKywzF5Wb {
+#points_shop_root .HUGDjnrH1Co- ._0Et5L0-gwxc- {
     max-width: unset;
     padding: 0;
 }
@@ -29,24 +29,24 @@
 /*
 ! Your Balance
 */
-#points_shop_root ._3M7bfuSoa6JGmxA1QmgvE- ._3C7A8Q_M6ai522YvsjLGJp {
+#points_shop_root .HUGDjnrH1Co- ._3C7A8Q_M6ai522YvsjLGJp {
     flex-direction: row-reverse !important;
     gap: 6px;
     margin-right: 0;
 }
-#points_shop_root ._3M7bfuSoa6JGmxA1QmgvE- ._3C7A8Q_M6ai522YvsjLGJp::before {
+#points_shop_root .HUGDjnrH1Co- ._3C7A8Q_M6ai522YvsjLGJp::before {
     display: none;
 }
 
 
 /* Text */
-#points_shop_root ._3M7bfuSoa6JGmxA1QmgvE- ._3C7A8Q_M6ai522YvsjLGJp>div:has(._1DA621MdnSeE97mDV9Xo6N) {
+#points_shop_root .HUGDjnrH1Co- ._3C7A8Q_M6ai522YvsjLGJp>div:has(._1DA621MdnSeE97mDV9Xo6N) {
     align-items: flex-end;
     padding: 0;
 }
 
 
-#points_shop_root ._3M7bfuSoa6JGmxA1QmgvE- ._3C7A8Q_M6ai522YvsjLGJp ._1DA621MdnSeE97mDV9Xo6N {
+#points_shop_root .HUGDjnrH1Co- ._3C7A8Q_M6ai522YvsjLGJp ._1DA621MdnSeE97mDV9Xo6N {
     font-size: 10px;
     font-weight: 800;
     color: rgb(var(--st-blue));
@@ -60,13 +60,13 @@
 /*
 ! Position
 */
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- {
     flex-direction: column;
     align-items: center;
 }
 
 
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- {
     z-index: 99;
     overflow: visible;
     top: 0;
@@ -82,14 +82,14 @@
 /*
 ! Sections
 */
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX>.Panel {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ->.Panel {
     display: flex;
     gap: 16px;
     justify-content: space-evenly;
     height: 100%;
 }
 
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5 {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM- {
     display: flex;
     height: 30px;
     flex-direction: column;
@@ -97,26 +97,26 @@
 }
 
 
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5 ._3F5iu5eLMKJWPO589tdk9p {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM- ._9UuMR813HW4- {
     padding: 0;
 }
 
 
 /* Title */
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5 .BVtL0_ttO-7ESEyO67g3w {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM- .iC89KZRmD3g- {
     height: 30px;
     padding: 0;
     text-align: center;
     line-height: 30px;
     color: #9c9c9c;
 }
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5:hover .BVtL0_ttO-7ESEyO67g3w {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM-:hover .iC89KZRmD3g- {
     color: #fff;
     background-color: rgb(var(--st-color-2));
 }
 
 /* Last Title */
-._1Y8hK5A-ASv-Y5SGGb5Em5:not(.padding-bottom-none) .BVtL0_ttO-7ESEyO67g3w::before {
+.lpZBduTm0mM-:not(.padding-bottom-none) .iC89KZRmD3g-::before {
     content: '\e833';
     position: relative;
     font-family: FluentSystemIcons-Filled !important;
@@ -129,7 +129,7 @@
     -webkit-font-smoothing: antialiased;
     color: #9c9c9c;
 }
-._1Y8hK5A-ASv-Y5SGGb5Em5:not(.padding-bottom-none) .BVtL0_ttO-7ESEyO67g3w::before:hover {
+.lpZBduTm0mM-:not(.padding-bottom-none) .iC89KZRmD3g-::before:hover {
     color: #fff;
 }
 
@@ -137,7 +137,7 @@
 /*
 ! Items
 */
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5 ._2mFH5j7jjyfKD6D14nhTB5 {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM- .FiYqYZBSUy8- {
     position: relative;
     top: -500px;
     margin: 0;
@@ -148,16 +148,16 @@
     background: unset;
     background-color: rgb(var(--st-color-3));
 }
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5:hover ._2mFH5j7jjyfKD6D14nhTB5 {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM-:hover .FiYqYZBSUy8- {
     top: 0;
 }
 
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5 ._2mFH5j7jjyfKD6D14nhTB5:nth-of-type(1) {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM- .FiYqYZBSUy8-:nth-of-type(1) {
     padding-top: 6px;
     border-top: 3px solid rgb(var(--st-color-5));
     border-radius: var(--st-border-radius) var(--st-border-radius) 0 0 !important;
 }
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5 ._2mFH5j7jjyfKD6D14nhTB5:last-of-type {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM- .FiYqYZBSUy8-:last-of-type {
     padding-bottom: 6px;
     border-bottom: 3px solid rgb(var(--st-color-5));
     border-radius: 0 0 var(--st-border-radius) var(--st-border-radius) !important;
@@ -165,14 +165,14 @@
 
 
 /* Text */
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5 ._2mFH5j7jjyfKD6D14nhTB5 ._2CstpDQdKu0LihYIhSlbsq {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM- .FiYqYZBSUy8- ._2CstpDQdKu0LihYIhSlbsq {
     width: -webkit-fill-available;
     padding: 6px 12px;
     font-weight: 500;
     border-radius: var(--st-border-radius);
     color: #9c9c9c;
 }
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1B_k-wp3lqSLARvY8-5-EX ._1Y8hK5A-ASv-Y5SGGb5Em5 ._2mFH5j7jjyfKD6D14nhTB5:hover ._2CstpDQdKu0LihYIhSlbsq {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- .d7He2hxHNDQ- .lpZBduTm0mM- .FiYqYZBSUy8-:hover ._2CstpDQdKu0LihYIhSlbsq {
     color: #fff;
     background-color: rgb(var(--st-color-2));
 }
@@ -182,11 +182,11 @@
 /*
 & Home
 */
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3uAuM7D5wUQg-5M21NGJc5 {
+#points_shop_root .kYT-MBE2bZg- .GRnRr6m2Ebs- {
     background: unset;
 }
 
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3uAuM7D5wUQg-5M21NGJc5 ._1vgF7y8x0h-yXyDW_zLgnG {
+#points_shop_root .kYT-MBE2bZg- .GRnRr6m2Ebs- .tzrApHrBQDw- {
     display: none;
 }
 
@@ -194,26 +194,26 @@
 /*
 ! Header
 */
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L._1Y8hK5A-ASv-Y5SGGb5Em5:has(.nmZGbyIJS9Khyye40Xqec) {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L.lpZBduTm0mM-:has(.xON8oDeeQhs-) {
     padding: 124px 0;
 }
 
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L._1Y8hK5A-ASv-Y5SGGb5Em5 .nmZGbyIJS9Khyye40Xqec {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L.lpZBduTm0mM- .xON8oDeeQhs- {
     flex-direction: column;
 }
 
 
 /* IMG */
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L._1Y8hK5A-ASv-Y5SGGb5Em5 .nmZGbyIJS9Khyye40Xqec ._37JZ_3hEHtfr4U47-CApJL {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L.lpZBduTm0mM- .xON8oDeeQhs- .Ndm52J2H-oY- {
     opacity: 0;
 }
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L._1Y8hK5A-ASv-Y5SGGb5Em5 .nmZGbyIJS9Khyye40Xqec ._3vfTyeYC_FM8Vasl_QTcGc {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L.lpZBduTm0mM- .xON8oDeeQhs- .UM-1qKdbZ4I- {
     transform: translateY(-127px);
 }
 
 
 /* Text */
-#points_shop_root ._1TznBfOuD_2xPpXIWUDeW6 ._3RDAb3BHcPamYwkrsBsOiL ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L._1Y8hK5A-ASv-Y5SGGb5Em5 .nmZGbyIJS9Khyye40Xqec ._1gjQLNTlec3cPDJhWPr52h {
+#points_shop_root .kYT-MBE2bZg- .Fif6UQy3x0E- ._1Zwjfp7uC-ucOlcO5hWzSq ._1vtnSPuMGOHiNcy6sGp83L.lpZBduTm0mM- .xON8oDeeQhs- .SAk8QmeqGJg- {
     align-items: center;
 }
 

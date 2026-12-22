@@ -1,4 +1,4 @@
-.st-overlay-GameOverview .C9tvuqqEXGcrkcAtHrQ_R._290hvyptb3mP0rOSaapjgZ {
+.st-overlay-GameOverview .a924d-UhvAk-._6J4IoMdn1MI- {
     height: -webkit-fill-available;
     padding: 0;
     background: unset;
@@ -9,8 +9,8 @@
 /*
 & Title Bar
 */
-.st-overlay-GameOverview ._2O7tjQ9VWj5nhZ0y-pdpX2,
-.st-overlay-GameOverview ._2heIyaBp5LdaF76WpjYU4R {
+.st-overlay-GameOverview ._6vTThZUDN40-,
+.st-overlay-GameOverview .NNz4ERMAOQY- {
     display: none !important;
 }
 
@@ -19,7 +19,7 @@
 /*
 & List
 */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l {
+.st-overlay-GameOverview .gGxAFAL943k- {
     gap: 6px;
     margin: 0 12px 12px;
     padding: 0;
@@ -30,11 +30,11 @@
 /*
 ! Content Items
 */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l>div:not(:has(*)) {
+.st-overlay-GameOverview .gGxAFAL943k->div:not(:has(*)) {
     display: none;
 }
 
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._1vG-vFfwpDeNStVbyo1Qy6 {
+.st-overlay-GameOverview .gGxAFAL943k- .GhFGkgaEZdo- {
     position: relative;
     display: flex;
     flex-direction: column;
@@ -47,7 +47,7 @@
 
 
 /** Header */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._2wBK7MqJSrj6QCxf3357yL {
+.st-overlay-GameOverview .gGxAFAL943k- .eVU6BzDEKM4- {
     justify-content: unset;
     padding: 0;
     font-size: 15px;
@@ -57,19 +57,19 @@
 }
 
 /*^ Icons */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._2wBK7MqJSrj6QCxf3357yL svg {
+.st-overlay-GameOverview .gGxAFAL943k- .eVU6BzDEKM4- svg {
     display: none;
 }
 
 
 /** Content */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._17TJ4vdOZjHL-bjbRUKzxp {
+.st-overlay-GameOverview .gGxAFAL943k- .aBSVWtHPKcE- {
     gap: 6px;
     padding: 0 !important;
 }
 
 /*^ Playtime */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._1g_TUEp_Z0N96bj-QwdYKO {
+.st-overlay-GameOverview .gGxAFAL943k- .VA5wiziiaPw- {
     flex-direction: row;
     justify-content: space-between;
     gap: 6px;
@@ -80,7 +80,7 @@
     color: #fff;
 }
 
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._1g_TUEp_Z0N96bj-QwdYKO>div {
+.st-overlay-GameOverview .gGxAFAL943k- .VA5wiziiaPw->div {
     display: flex;
     justify-content: center;
     width: -webkit-fill-available;
@@ -90,19 +90,19 @@
 }
 
 /*^ Your Screenshots */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l .ZLlpmN3vSIU5A2UxyOrsd {
+.st-overlay-GameOverview .gGxAFAL943k- .gbhVe13GoI8- {
     gap: 12px;
     padding: 12px;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-2));
 }
 
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l .ZLlpmN3vSIU5A2UxyOrsd .f99W0tT-JFL_k2wpg5n07 {
+.st-overlay-GameOverview .gGxAFAL943k- .gbhVe13GoI8- .f8i-xAjsMbo- {
     display: flex;
     margin: 0;
 }
 
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l .ZLlpmN3vSIU5A2UxyOrsd .f99W0tT-JFL_k2wpg5n07 img {
+.st-overlay-GameOverview .gGxAFAL943k- .gbhVe13GoI8- .f8i-xAjsMbo- img {
     width: 100%;
     max-width: unset;
     border: unset;
@@ -110,7 +110,7 @@
 }
 
 /*^ Guide items */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._2OwqXw1nhBL430bsYTeEr- {
+.st-overlay-GameOverview .gGxAFAL943k- .piF5EhxYFa4- {
     gap: 12px;
     margin: 0;
     padding: 12px;
@@ -118,29 +118,29 @@
     color: #fff !important;
     background-color: rgb(var(--st-color-2));
 }
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._2OwqXw1nhBL430bsYTeEr-:hover {
+.st-overlay-GameOverview .gGxAFAL943k- .piF5EhxYFa4-:hover {
     background-color: rgb(var(--st-color-4));
 }
 
 /* Text */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._2OwqXw1nhBL430bsYTeEr- ._1MjGj-PnZrDcvW3E-icWTI {
+.st-overlay-GameOverview .gGxAFAL943k- .piF5EhxYFa4- .cqsUDxHn7YM- {
     font-size: 13px;
     font-weight: 500;
 }
 
 /* Stars */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._2OwqXw1nhBL430bsYTeEr- ._1lO3nzLgKqAhfY2uJwky4f {
+.st-overlay-GameOverview .gGxAFAL943k- .piF5EhxYFa4- .vI3Stbv40lk- {
     color: rgb(var(--st-accent-1));
 }
 
 /*^ Players */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._1vG-vFfwpDeNStVbyo1Qy6:has(._2fYjCJSwdJxdjbi7ysISdL) ._2wBK7MqJSrj6QCxf3357yL {
+.st-overlay-GameOverview .gGxAFAL943k- .GhFGkgaEZdo-:has(.mT4rRfrfQTk-) .eVU6BzDEKM4- {
     align-items: center;
     height: 32px;
 }
 
 /* Button */
-.st-overlay-GameOverview ._27m9Qbg4ShilOgwvYZWV8l ._1vG-vFfwpDeNStVbyo1Qy6:has(._2fYjCJSwdJxdjbi7ysISdL) ._17TJ4vdOZjHL-bjbRUKzxp {
+.st-overlay-GameOverview .gGxAFAL943k- .GhFGkgaEZdo-:has(.mT4rRfrfQTk-) .aBSVWtHPKcE- {
     position: absolute;
     top: 12px;
     right: 12px;

@@ -63,7 +63,9 @@
 ! Remove after plugin is fixed
 *
 */
-.ewJx-kmPr-8- {
+.NGjNcNxDz0Y-,
+/* wishlist, cart, charts: Steam sends this block with class names no stylesheet has */
+#global_header div:has(> button > img) {
   display: none !important;
 }
 
@@ -102,7 +104,7 @@ body .page_content,
 body .market_page_fullwidth,
 body #BG_bottom,
 body .maincontent,
-body ._22xtsolKcQit92o-LBeRWD {
+body .cE9cj0nbqpY- {
     position: relative !important;
     width: 100% !important;
     max-width: var(--st-store-max-width) !important;
@@ -112,7 +114,7 @@ body ._22xtsolKcQit92o-LBeRWD {
 }
 
 /*! Steam Replay page */
-body .page_content_ctn:has(._2Mj4nu3kK3ic2TFv5uwGTw._3kunV-qalJTBLAvNB9lUDg) {
+body .page_content_ctn:has(.hJYEynQkmdU-.wbSwZ4ddIBM-) {
     max-width: 100% !important;
 }
 
@@ -684,7 +686,7 @@ html body.v6 .StoreMenuLoadingPlaceholder .PlaceholderInner {
 /*
 & Live tag
 */
-html body.v6 ._2R1rYdwKuMFLsEb4WvJYdD,
+html body.v6 ._0gJGcmwuUII-,
 html body.v6 .broadcast_live_stream_icon {
     top: 6px;
     left: 6px;
@@ -704,12 +706,12 @@ html body.v6 .broadcast_live_stream_icon {
     box-shadow: unset;
 }
 
-html body.v6 .ds_flagged ._2R1rYdwKuMFLsEb4WvJYdD,
+html body.v6 .ds_flagged ._0gJGcmwuUII-,
 html body.v6 .ds_flagged .broadcast_live_stream_icon {
     left: calc(6px + 26px + 6px);
 }
 
-html body.v6 ._2R1rYdwKuMFLsEb4WvJYdD::before,
+html body.v6 ._0gJGcmwuUII-::before,
 html body.v6 .broadcast_live_stream_icon::before {
     content: "";
     display: flex;
@@ -896,7 +898,6 @@ html body.v6 .ds_wishlist_flag::before {
 & Carousel container
 */
 .carousel_container .carousel_thumbs,
-.carousel ._3HjnEmKg66o82ah74EIvmq,
 .carousel .I8j65FBXdOY- {
     display: flex;
     gap: 6px;
@@ -910,7 +911,6 @@ html body.v6 .ds_wishlist_flag::before {
 }
 
 .carousel_container .carousel_thumbs > div,
-.carousel ._3HjnEmKg66o82ah74EIvmq > button,
 .carousel .I8j65FBXdOY- > button {
     display: block;
     width: 12px;
@@ -922,13 +922,11 @@ html body.v6 .ds_wishlist_flag::before {
 }
 
 .carousel_container .carousel_thumbs > div.focus,
-.carousel ._3HjnEmKg66o82ah74EIvmq > button.carousel__dot--selected,
 .carousel .I8j65FBXdOY- > button.carousel__dot--selected {
     width: 24px;
     background-color: rgb(var(--st-accent-1));
 }
 
-.carousel ._3HjnEmKg66o82ah74EIvmq > button > svg,
 .carousel .I8j65FBXdOY- > button > svg {
     display: none;
 }

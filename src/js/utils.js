@@ -63,32 +63,32 @@ export const createContainerTracker =(selector, { onCleanup, onSetup, onUpdate }
 };
 
 export const CssClassNames = {
-    HtmlRoot: '.Rp8QOGJ2DypeDniMnRBhr',
-    WebkitRoot: '._1rDh5rXSFZJOqCa4UpnI4z',
-    MainBody: '.RGNMWtyj73_-WdhflrmuY',
-    RightPanel: '._3BFcmjAaMyP6GTPwc0VyWi',
+    HtmlRoot: '.sLdtmSh8EWA-',
+    WebkitRoot: '.XE0-5ReyAJc-',
+    MainBody: '.HlxcAb-IEBU-',
+    RightPanel: '.OnJ8dHEJeWk-',
     Library: {
-        Body: '._9sPoVBFyE_vE87mnZJ5aB',
-        Container: '._3x1HklzyDs4TEjACrRO2tB',
-        Divider: '._276E6ijBpjMA2_iTxNhhjc',
+        Body: '.uht8-6ZJUF0-',
+        Container: '.jsz9DAW75D8-',
+        Divider: '.O6-bj2KvXcU-',
         Games: {
-            Container: '._1ijTaXJJA5YWl_fW2IxcaT',
-            Game: '._2-O4ZG0KrnSrzISHBKctFQ',
-            Separator: '._2RggXvVkWMDvvxFegjtKso',
-            Name: '._2SXJM0PeFEi3gbC7V3S5pE',
+            Container: '.lg6-cwV02aQ-',
+            Game: '.-RwMs73Mz64-',
+            Separator: '.SJL91Yc0gOo-',
+            Name: '._6ro9yCwxPkY-',
         }
     },
     UserPanel: {
-        Container: '._3cykd-VfN_xBxf3Qxriccm',
-        Button: '._2Szzh5sKyGgnLUR870zbDE',
-        FriendButton: '._1TdaAqMFadi0UTqilrkelR',
-        FamilyButton: '._13vrqU6oOqmmxrsZSW5O39',
+        Container: '.lTKivHuJlDM-',
+        Button: '._3pKfin8hHyw-',
+        FriendButton: '.h6ztqgqtW-M-',
+        FamilyButton: '.alU3I0pZ40g-',
     },
-    DownloadBar: '._1_yS5UP7el0aN4vntx3dx',
+    DownloadBar: '.DzHIT5Uwdts-',
     Overlay: {
-        Clock: '.vCykYvbW9JAoUuOZK3L8M',
-        Sidebar: '.fbu3l7kPiBeb3EKCjIb8n',
-        ActiveButton: '._1BXjK5v8XI_SEhGola5ftn',
-        PinnedButton: '._3EcEdRFCaMHk3xQ16qirtm._1dJ6yrpvLYTTBOt2IhFPua',
+        Clock: '.E7SNe9vaRLw-',
+        Sidebar: '.ObVX0lPurkw-',
+        ActiveButton: '.KbOXXb3oaVo-',
+        PinnedButton: '.NqV-KkxW8Ao-.TgE3m4gogBk-',
     },
 };

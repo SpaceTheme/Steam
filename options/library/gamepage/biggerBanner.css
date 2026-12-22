@@ -1,16 +1,16 @@
-body .NZMJ6g2iVnFsOOp-lDmIP {
+body .i9KcRmbfbvg- {
     --header-height: calc(100vh - 46px - 16px - 12px - 70px - 6px - 40px - 16px - 16px) !important;
     max-height: unset !important;
 }
-body .NZMJ6g2iVnFsOOp-lDmIP._1ZNHIcPSbQl11wXtomcqgH {
+body .i9KcRmbfbvg-.MPvvDvGTX4E- {
     height: calc(var(--header-height) + 46px) !important;
 }
-body .NarrowRightPanel .NZMJ6g2iVnFsOOp-lDmIP {
+body .NarrowRightPanel .i9KcRmbfbvg- {
    --header-height: calc(100vh - 32px - 16px - 12px - 70px - 6px - 40px - 16px - 16px) !important;
 }
 
 
-body .NZMJ6g2iVnFsOOp-lDmIP.NZMJ6g2iVnFsOOp-lDmIP ._1IX7FPSY9Jb82KhBVBSkZa {
+body .i9KcRmbfbvg-.i9KcRmbfbvg- .rzNYjeGJ-u8- {
     max-height: unset !important;
 }
 
@@ -20,11 +20,11 @@ body .NZMJ6g2iVnFsOOp-lDmIP.NZMJ6g2iVnFsOOp-lDmIP ._1IX7FPSY9Jb82KhBVBSkZa {
 &  Option support
 */
 @container style(--st-option-playbarInBanner: on) {
-    body .NZMJ6g2iVnFsOOp-lDmIP {
+    body .i9KcRmbfbvg- {
         --header-height: calc(100vh - 46px - 16px - 16px - 16px) !important;
         max-height: unset !important;
     }
-    body .NarrowRightPanel .NZMJ6g2iVnFsOOp-lDmIP {
+    body .NarrowRightPanel .i9KcRmbfbvg- {
         --header-height: calc(100vh - 80px - 16px - 16px - 16px) !important;
     }
 }

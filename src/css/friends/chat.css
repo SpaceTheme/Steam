@@ -40,23 +40,23 @@
     overflow-y: hidden;
 }
 
-._3f1rJf0BU79ub9YR2KihaT {
+._3FQwjlIgi7w- {
     gap: 6px;
     border: none;
 }
 
-._2XZq-_f6npaQdAgeRzKIkz {
+.CKeTo7GUttw- {
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-4));
 }
-._2XZq-_f6npaQdAgeRzKIkz:hover {
+.CKeTo7GUttw-:hover {
     cursor: pointer;
 }
-._2XZq-_f6npaQdAgeRzKIkz.Yd-DsWkYiFiYwpci--Yk_ {
+.CKeTo7GUttw-.vkipGY2XbEk- {
     background-color: rgb(var(--st-color-2));
 }
-._2XZq-_f6npaQdAgeRzKIkz::before,
-._2XZq-_f6npaQdAgeRzKIkz::after {
+.CKeTo7GUttw-::before,
+.CKeTo7GUttw-::after {
     display: none;
 }
 
@@ -124,7 +124,7 @@
 }
 
 
-.ChatSpeaker .nibodjvvrm86uCfnnAn4g.avatarHolder {
+.ChatSpeaker .smhvevvCFp8-.avatarHolder {
     position: absolute;
     top: 0;
     left: -44px;
@@ -134,14 +134,14 @@
 }
 
 
-.ChatSpeaker ._3h-QRJGxnVOIExtHD1R0f2.avatar {
+.ChatSpeaker .SZjygYPGg9E-.avatar {
     width: unset;
     height: unset;
     border: none;
     border-radius: 100%;
     box-shadow: none;
 }
-.ChatSpeaker .X_mJE4BYV5StDPwZhSiAu.avatarFrame {
+.ChatSpeaker ._2KbeoaNSkCU-.avatarFrame {
     display: block !important;
     position: absolute;
     top: 0;
@@ -187,26 +187,26 @@
     border-radius: var(--st-border-radius) var(--st-border-radius) 0 0;
     background-color: rgb(var(--st-color-4));
 }
-.ChatMessageBlock:has(.msg._3qYm9oxf8MdyvQDJgbfCrF:nth-child(2) .chatImageContainer) .ChatSpeaker {
+.ChatMessageBlock:has(.msg.BSurIEbLTEY-:nth-child(2) .chatImageContainer) .ChatSpeaker {
     padding: 6px 12px;
     border-radius: var(--st-border-radius);
 }
 
-.msg._3qYm9oxf8MdyvQDJgbfCrF {
+.msg.BSurIEbLTEY- {
     width: fit-content;
     margin: 6px 0 0;
     padding: 6px 12px !important;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-4));
 }
-.msg._3qYm9oxf8MdyvQDJgbfCrF:nth-child(2) {
+.msg.BSurIEbLTEY-:nth-child(2) {
     width: auto;
     margin: 0;
     padding: 0 12px 6px !important;
     border-radius: 0 0 var(--st-border-radius) var(--st-border-radius);
     background-color: rgb(var(--st-color-4));
 }
-.msg._3qYm9oxf8MdyvQDJgbfCrF:has(.chatImageContainer) {
+.msg.BSurIEbLTEY-:has(.chatImageContainer) {
     width: 340px;
     margin: 0;
     padding: 0 !important;
@@ -214,19 +214,19 @@
     background-color: unset;
 }
 
-.msg._3qYm9oxf8MdyvQDJgbfCrF .msgText {
+.msg.BSurIEbLTEY- .msgText {
     color: #fff;
 }
 
-.msg._3qYm9oxf8MdyvQDJgbfCrF .chatImageContainer .BBCodeImageWrapper {
+.msg.BSurIEbLTEY- .chatImageContainer .BBCodeImageWrapper {
     background-color: unset;
 }
-.msg._3qYm9oxf8MdyvQDJgbfCrF .chatImageContainer .chatImageFull {
+.msg.BSurIEbLTEY- .chatImageContainer .chatImageFull {
     border-radius: var(--st-border-radius);
 }
 
 
-.msg._3qYm9oxf8MdyvQDJgbfCrF .FriendChatTimeStamp {
+.msg.BSurIEbLTEY- .FriendChatTimeStamp {
     width: fit-content !important;
     top: 50%;
     left: -46px;
@@ -235,7 +235,7 @@
     color: #a7a7a7;
     transform: translateY(-50%);
 }
-.msg._3qYm9oxf8MdyvQDJgbfCrF:hover .FriendChatTimeStamp {
+.msg.BSurIEbLTEY-:hover .FriendChatTimeStamp {
     opacity: 1;
 }
 
@@ -295,14 +295,14 @@
 }
 
 
-._3Ule3rolhZJiBN4yNNtk1s {
+.pvP8JT4e7EA- {
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-2));
     box-shadow: none;
 }
 
 
-/*._113iuw_HlE_qSgt9cGWCSv {
+/*.FcUxYTJ41iw- {
     height: fit-content;
     margin: 0 0 0 32px;
     padding: 6px 12px;

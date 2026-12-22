@@ -1,126 +1,126 @@
 /*
 & Custom sidebar icons
 */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ- .JQcvLkhr-Qg-::before {
     font-size: 18px;
     color: #b8bcbf;
 }
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO:hover ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-:hover .JQcvLkhr-Qg-::before {
     color: #fff;
 }
 
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO ._1rD8X96FdnksZLvRRlEiCR svg {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ- .JQcvLkhr-Qg- svg {
     display: none;
 }
 
 /*^ Account tab */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/account"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/account"] .JQcvLkhr-Qg-::before {
     content: "\e93b";
 }
 
 /*^ Friends & Chat */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/friends"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/friends"] .JQcvLkhr-Qg-::before {
     content: "\f5b3";
 }
 
 /*^ Family */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/family"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/family"] .JQcvLkhr-Qg-::before {
     content: "\f5c3";
 }
 
 /*^ Security */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/security"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/security"] .JQcvLkhr-Qg-::before {
     content: "\f6c8";
 }
 
 /*^ Notifications */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/notifications"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/notifications"] .JQcvLkhr-Qg-::before {
     content: "\e019";
 }
 
 /*^ Interface */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/interface"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/interface"] .JQcvLkhr-Qg-::before {
     content: "\f05f6";
 }
 
 /*^ Store */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/store"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/store"] .JQcvLkhr-Qg-::before {
     content: "\f26b";
 }
 
 /*^ Library */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/library"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/library"] .JQcvLkhr-Qg-::before {
     content: "\f4dd";
 }
 
 /*^ Downloads */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/downloads"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/downloads"] .JQcvLkhr-Qg-::before {
     content: "\f151";
 }
 
 /*^ Storage */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/storage"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/storage"] .JQcvLkhr-Qg-::before {
     content: "\f0319";
 }
 
 /*^ Cloud */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/cloud"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/cloud"] .JQcvLkhr-Qg-::before {
     content: "\e3c4";
 }
 
 /*^ Ingame */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/ingame"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/ingame"] .JQcvLkhr-Qg-::before {
     content: "\eeb9";
 }
 
 /*^ Compatibility */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/compatibility"] ._1rD8X96FdnksZLvRRlEiCR svg {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/compatibility"] .JQcvLkhr-Qg- svg {
     display: block;
 }
 
 /*^ Accessibility */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/accessibility"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/accessibility"] .JQcvLkhr-Qg-::before {
     content: "\f104";
 }
 
 /*^ Controller */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/controller"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/controller"] .JQcvLkhr-Qg-::before {
     content: "\eeb9";
 }
 
 /*^ Gamerecording */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/gamerecording"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/gamerecording"] .JQcvLkhr-Qg-::before {
     content: "\f662";
     font-family: FluentSystemIcons-Regular !important;
 }
 
 /*^ Voice */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/voice"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/voice"] .JQcvLkhr-Qg-::before {
     content: "\f552";
 }
 
 /*^ Remoteplay */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/remoteplay"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/remoteplay"] .JQcvLkhr-Qg-::before {
     content: "\e455";
 }
 
 /*^ Broadcast */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/broadcast"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/broadcast"] .JQcvLkhr-Qg-::before {
     content: "\f4fb";
 }
 
 /*^ Music */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/music"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/music"] .JQcvLkhr-Qg-::before {
     content: "\e863";
 }
 
 /*^ Developer */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/developer"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/developer"] .JQcvLkhr-Qg-::before {
     content: "\f2f0";
 }
 
 /*^ Valve Internal */
-body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/internal"] ._1rD8X96FdnksZLvRRlEiCR::before {
+body .OrbQbwXDhqM- .rB0bL-tvRQQ-[id*="/settings/internal"] .JQcvLkhr-Qg-::before {
     content: "\f2f0";
 }
 
@@ -132,7 +132,7 @@ body ._2kwFFHckg8jvnwJfg9-la8 ._1-vlriAtKYDViAEunue4VO[id*="/settings/internal"]
 /*
 ! Avatar
 */
-body .DialogBody ._2SLehb0Hvx-jWmuv0gPqB- ._2Qyhcy1iiwhD1Mn6m4teKQ {
+body .DialogBody ._9nFmK3EnjqI- .dl7nTSYhu0M- {
     margin: 0 12px 0 0;
 }
 
@@ -140,13 +140,13 @@ body .DialogBody ._2SLehb0Hvx-jWmuv0gPqB- ._2Qyhcy1iiwhD1Mn6m4teKQ {
 /*
 ! Add Funds & Privacy & Account Details buttons
 */
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx {
+body .DialogBody .KTfXqPwdNAE- {
     gap: 6px;
     padding: 0 12px 6px;
     background-color: rgb(var(--st-color-2));
 }
 
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P {
+body .DialogBody .KTfXqPwdNAE- .PLRYQBNjnYw- {
     display: grid;
     gap: 6px;
     grid-auto-columns: auto 1fr;
@@ -161,13 +161,13 @@ body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P {
     background-color: rgb(var(--st-color-4)) !important;
     box-shadow: unset !important;
 }
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P:hover {
+body .DialogBody .KTfXqPwdNAE- .PLRYQBNjnYw-:hover {
     background-color: rgb(var(--st-color-3)) !important;
 }
 
 
 /** Custom icons */
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P::before {
+body .DialogBody .KTfXqPwdNAE- .PLRYQBNjnYw-::before {
     grid-area: icon;
     opacity: 1;
     position: unset;
@@ -176,35 +176,35 @@ body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P::before {
     box-shadow: unset;
 }
 
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P svg {
+body .DialogBody .KTfXqPwdNAE- .PLRYQBNjnYw- svg {
     display: none;
 }
 
 /*^ Add Funds */
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P:nth-child(1)::before {
+body .DialogBody .KTfXqPwdNAE- .PLRYQBNjnYw-:nth-child(1)::before {
     content: "\f55a";
 }
 
 /*^ Privacy */
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P:nth-child(2)::before {
+body .DialogBody .KTfXqPwdNAE- .PLRYQBNjnYw-:nth-child(2)::before {
     content: "\f408";
 }
 
 /*^ Account Details */
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P:nth-child(3)::before {
+body .DialogBody .KTfXqPwdNAE- .PLRYQBNjnYw-:nth-child(3)::before {
     content: "\e941";
 }
 
 
 /** Title */
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P ._3wadwgMy2-9k8uOKh3iSdT {
+body .DialogBody .KTfXqPwdNAE- .PLRYQBNjnYw- .DRwZz6j7DGQ- {
     grid-area: title;
     text-align: left;
     line-height: 24px;
 }
 
 /** Description */
-body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P ._3Wb9yDmYPUJksCr7HmaT9H {
+body .DialogBody .KTfXqPwdNAE- .PLRYQBNjnYw- .Pl3wuAV1-WU- {
     grid-area: desc;
     text-align: left;
 }
@@ -217,12 +217,12 @@ body .DialogBody .onPxgvGKxGbKdE7dDWrMx ._2HosnnI_K6IvS1QMGhq46P ._3Wb9yDmYPUJks
 /*
 ! Create or join button
 */
-body .DialogBody .WIVHxIb79kMHNG7iA_Q9H {
+body .DialogBody .SLkxhyZVydY- {
     margin: 12px 0;
 }
 
 
-body .DialogBody .WIVHxIb79kMHNG7iA_Q9H ._3W3GOfKp-DI8NI_UMouX-S {
+body .DialogBody .SLkxhyZVydY- .-A0tAEtQg0o- {
     display: none;
 }
 
@@ -230,7 +230,7 @@ body .DialogBody .WIVHxIb79kMHNG7iA_Q9H ._3W3GOfKp-DI8NI_UMouX-S {
 /*
 ! List
 */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 {
+body .DialogBody .sHoOkmQjpdE- {
     margin-bottom: 12px;
     padding: 12px;
     border-radius: var(--st-border-radius);
@@ -239,44 +239,44 @@ body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 {
 
 
 /** Title */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX {
+body .DialogBody .sHoOkmQjpdE- .Wlo33RK5v5M- {
     gap: 6px;
     margin-bottom: 12px;
     padding: 0;
 }
 
 /*^ Icon */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX ._1RfVQWVozb8NJ_wmCLAtxP {
+body .DialogBody .sHoOkmQjpdE- .Wlo33RK5v5M- .gZNrKSAUhwo- {
     display: flex;
 }
 
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX ._1RfVQWVozb8NJ_wmCLAtxP::before {
+body .DialogBody .sHoOkmQjpdE- .Wlo33RK5v5M- .gZNrKSAUhwo-::before {
     content: "\f5c3" !important;
     font-size: 22px;
     color: #b8bcbf;
 }
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX ._1RfVQWVozb8NJ_wmCLAtxP svg {
+body .DialogBody .sHoOkmQjpdE- .Wlo33RK5v5M- .gZNrKSAUhwo- svg {
     display: none;
 }
 
 
 /** Button */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 ._3epr8QYWw_FqFgMx38YEEm {
+body .DialogBody .sHoOkmQjpdE- .XLOnFhzOwb0- {
     margin-bottom: 12px;
 }
 
 
 /** Member list */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection {
     padding: 12px;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-3));
 }
 
 /*^ Title */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .SettingsDialogSubHeader {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .SettingsDialogSubHeader {
     margin-bottom: 12px;
     padding: 0;
     letter-spacing: unset;
@@ -284,47 +284,47 @@ body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .SettingsDialog
 }
 
 /*^ Member */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection ._2LyGIHuQ8SFKb5T262YUvg {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- {
     margin: 0 0 6px !important;
     padding: 12px !important;
     background-color: rgb(var(--st-color-4));
 }
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection ._2LyGIHuQ8SFKb5T262YUvg:last-of-type {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw-:last-of-type {
     margin-bottom: 0 !important;
 }
 
 /* User Infos */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection ._2LyGIHuQ8SFKb5T262YUvg ._2oSTSohQ1CZIgVn7E6_0Ft {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .giqUsooCFVw- {
     gap: 12px;
     margin-right: auto;
 }
 
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection ._2LyGIHuQ8SFKb5T262YUvg ._2oSTSohQ1CZIgVn7E6_0Ft .nOdcT-MoOaXGePXLyPe0H {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .giqUsooCFVw- .DiM-YEuAiRQ- {
     font-size: 18px;
     font-weight: 500;
     line-height: normal;
 }
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection ._2LyGIHuQ8SFKb5T262YUvg ._2oSTSohQ1CZIgVn7E6_0Ft ._2Ri005Wg_uXDTa71kdRbcN {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .giqUsooCFVw- .KzNkmPbkAaI- {
     font-size: 13px;
     font-weight: 400;
     line-height: normal;
 }
 
 /* Type */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection ._2LyGIHuQ8SFKb5T262YUvg ._3VzCnvA_1SxskuCqmZkkHA ._1uvKF_UbD6VhnVdaRkXhbu {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .j4i41f9JjvI- .GlXtC9FjEn0- {
     display: none;
 }
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection ._2LyGIHuQ8SFKb5T262YUvg ._3VzCnvA_1SxskuCqmZkkHA ._3C9nRrwzQk9qHlJx6NaXDI {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .j4i41f9JjvI- .O3Jk02D0k5M- {
     font-size: 14px;
     font-weight: 500;
     line-height: 20px;
 }
 
 /* Me */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection ._2LyGIHuQ8SFKb5T262YUvg ._2W_HQa5Rhf-hHITgV5H0bu {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .BeFK8ZlH3Wk- {
     width: unset;
     height: unset;
     padding: 6px 12px;
@@ -342,7 +342,7 @@ body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection ._2LyGIHuQ8SFKb
 /*
 ! Client & Friend Notifications header
 */
-body .DialogBody ._2zGUtyw-lRSsEUPY1qaqf7 {
+body .DialogBody .-gX48zI5kYw- {
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
@@ -353,13 +353,13 @@ body .DialogBody ._2zGUtyw-lRSsEUPY1qaqf7 {
     background-color: rgb(var(--st-color-2));
 }
 
-body .DialogBody ._2zGUtyw-lRSsEUPY1qaqf7 .SettingsDialogSubHeader {
+body .DialogBody .-gX48zI5kYw- .SettingsDialogSubHeader {
     border-radius: 0;
     background: none;
 }
 
 /*^ Show Toast / Play Sound labels */
-body .DialogBody ._2zGUtyw-lRSsEUPY1qaqf7 ._27r3CjIYhU20TsukVgm25C {
+body .DialogBody .-gX48zI5kYw- .ax09xz49Grs- {
     padding-bottom: 6px;
 }
 
@@ -367,7 +367,7 @@ body .DialogBody ._2zGUtyw-lRSsEUPY1qaqf7 ._27r3CjIYhU20TsukVgm25C {
 /*
 ! Flash window
 */
-body .DialogBody .DialogControlsSection > ._1RCWDLVLFja1TdD1P53BMq {
+body .DialogBody .DialogControlsSection > .HkBmDBsdm70- {
     margin: 0;
     padding: 12px 12px 6px;
     font-size: 16px;
@@ -403,12 +403,12 @@ body .DialogBody .kslgScf2gDsE4jgFDZHEW .HVw3CRf81mlOgayKXNIIB {
 }
 
 /*^ Items full width with checkboxes on the right */
-body .DialogBody .kslgScf2gDsE4jgFDZHEW .Jgod1QRim6eNfvia2_3Ac ._2tALpM7z8naXJ35Pp5fNAG {
+body .DialogBody .kslgScf2gDsE4jgFDZHEW .eM2QEVfngbM- .KCUAMncpiAg- {
     flex: 1;
     width: 100%;
 }
 
-body .DialogBody .kslgScf2gDsE4jgFDZHEW .Jgod1QRim6eNfvia2_3Ac ._2tALpM7z8naXJ35Pp5fNAG ._2VcTlXFC64Jtg9gvtT6cmY {
+body .DialogBody .kslgScf2gDsE4jgFDZHEW .eM2QEVfngbM- .KCUAMncpiAg- .bQjqavPfRH4- {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -416,7 +416,7 @@ body .DialogBody .kslgScf2gDsE4jgFDZHEW .Jgod1QRim6eNfvia2_3Ac ._2tALpM7z8naXJ35
     width: 100%;
 }
 
-body .DialogBody .kslgScf2gDsE4jgFDZHEW .Jgod1QRim6eNfvia2_3Ac ._2tALpM7z8naXJ35Pp5fNAG ._2VcTlXFC64Jtg9gvtT6cmY .PSZtxj2h3MlyYv-c9dgke {
+body .DialogBody .kslgScf2gDsE4jgFDZHEW .eM2QEVfngbM- .KCUAMncpiAg- .bQjqavPfRH4- .VG45c-H2PHw- {
     flex-shrink: 0;
     margin-left: auto;
 }
@@ -429,7 +429,7 @@ body .DialogBody .kslgScf2gDsE4jgFDZHEW .Jgod1QRim6eNfvia2_3Ac ._2tALpM7z8naXJ35
 /*
 ! Display size
 */
-body .DialogBody .DialogControlsSection > .DialogBodyText._2NyRKE2oI1jbaiJwFLf7CY {
+body .DialogBody .DialogControlsSection > .DialogBodyText.ThjtpFZ-4nw- {
     margin: 0;
     padding: 12px 12px 6px;
     border-top-left-radius: var(--st-border-radius);
@@ -437,7 +437,7 @@ body .DialogBody .DialogControlsSection > .DialogBodyText._2NyRKE2oI1jbaiJwFLf7C
     background-color: rgb(var(--st-color-2));
 }
 
-body .DialogBody .DialogControlsSection > .Panel:has(+ ._3pM_dXquibd9REIjArfe7m) {
+body .DialogBody .DialogControlsSection > .Panel:has(+ .anvaiM7Zeh0-) {
     margin-bottom: 12px !important;
     padding-bottom: 12px !important;
     border-bottom-left-radius: var(--st-border-radius);
@@ -445,7 +445,7 @@ body .DialogBody .DialogControlsSection > .Panel:has(+ ._3pM_dXquibd9REIjArfe7m)
 }
 
 /*^ Separator */
-body .DialogBody .DialogControlsSection > ._3pM_dXquibd9REIjArfe7m {
+body .DialogBody .DialogControlsSection > .anvaiM7Zeh0- {
     display: none;
 }
 
@@ -457,14 +457,14 @@ body .DialogBody .DialogControlsSection > ._3pM_dXquibd9REIjArfe7m {
 /*
 ! Game update timing
 */
-body .DialogBody .DialogControlsSection > ._3Vl2zkYPoCpw1q_1n28D3z {
+body .DialogBody .DialogControlsSection > .qGe1GQebZIg- {
     margin: -1px 0 0;
     padding: 0 12px 6px;
     background-color: rgb(var(--st-color-2));
 }
 
 /** Title */
-body .DialogBody .DialogControlsSection > ._3Vl2zkYPoCpw1q_1n28D3z > ._1RCWDLVLFja1TdD1P53BMq {
+body .DialogBody .DialogControlsSection > .qGe1GQebZIg- > .HkBmDBsdm70- {
     margin: 0;
     padding: 12px 12px 1px;
     font-weight: 500;
@@ -474,14 +474,14 @@ body .DialogBody .DialogControlsSection > ._3Vl2zkYPoCpw1q_1n28D3z > ._1RCWDLVLF
 }
 
 /** Description */
-body .DialogBody .DialogControlsSection > ._3Vl2zkYPoCpw1q_1n28D3z > ._3w92Ej5Kq7nbt5WACQ6jwI {
+body .DialogBody .DialogControlsSection > .qGe1GQebZIg- > .vCt9tDip4fg- {
     margin: -1px 0 0;
     padding: 6px 12px 0;
     background-color: rgb(var(--st-color-3));
 }
 
 /** Dropdown & exceptions button */
-body .DialogBody .DialogControlsSection > ._3Vl2zkYPoCpw1q_1n28D3z > ._1m4hl8tdIUyt1rAnE4y5ZQ {
+body .DialogBody .DialogControlsSection > .qGe1GQebZIg- > .lOaGpxyh5A8- {
     margin: -1px 0 0;
     padding: 12px;
     border-bottom-left-radius: var(--st-border-radius);
@@ -497,14 +497,14 @@ body .DialogBody .DialogControlsSection > ._3Vl2zkYPoCpw1q_1n28D3z > ._1m4hl8tdI
 /*
 ! Toolbar Preferences
 */
-body .DialogBody .DialogControlsSection div[data-rbd-droppable-id="tablist"]:has(._3e--AJv1pErMz7ete-Hprz.eKmEXJCm_lgme24Fp_HWt) {
+body .DialogBody .DialogControlsSection div[data-rbd-droppable-id="tablist"]:has(.lWtlwN8Avp0-.kwxrGJQL5-4-) {
     margin-bottom: 12px;
     padding-bottom: 6px;
     border-radius: 0 0 var(--st-border-radius) var(--st-border-radius);
     background-color: rgb(var(--st-color-2));
 }
 
-body .DialogBody .DialogControlsSection ._3e--AJv1pErMz7ete-Hprz.eKmEXJCm_lgme24Fp_HWt {
+body .DialogBody .DialogControlsSection .lWtlwN8Avp0-.kwxrGJQL5-4- {
     padding: 0 12px 6px;
     background-color: unset;
 }
