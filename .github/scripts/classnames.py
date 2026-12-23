@@ -313,7 +313,15 @@ def tray():
 
     def run():
         try:
-            msg = check()
+            while True:
+                try:
+                    msg = check()
+                    break
+                except urllib.error.HTTPError:
+                    raise
+                except urllib.error.URLError as e:  # the autostart is often faster than the network
+                    GLib.idle_add(status.set_label, f'No connection, retrying: {e.reason}'[:80])
+                    time.sleep(15)
         except Exception as e:
             msg = f'Error: {getattr(e, "stderr", None) or e}'.strip()
             subprocess.run(['notify-send', '-a', 'SpaceTheme', 'Class name check failed', msg])
