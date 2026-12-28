@@ -480,6 +480,26 @@ syncUserPanelWidth();
 
 
 
+// React still thinks the moved buttons are children of their old parent, so its DOM calls get sent to where the button is now.
+// Without this, Steam crashes with "Failed to execute 'insertBefore' on 'Node'" as soon as it adds or removes a button.
+const patchMovedParent = (parent) => {
+    if (!parent || parent.stMovedPatched) return;
+    parent.stMovedPatched = true;
+
+    const { insertBefore, removeChild } = parent;
+    parent.insertBefore = function (node, ref) {
+        return ref?.parentNode && ref.parentNode !== this ? ref.parentNode.insertBefore(node, ref) : insertBefore.call(this, node, ref);
+    };
+    parent.removeChild = function (child) {
+        return child.parentNode && child.parentNode !== this ? child.parentNode.removeChild(child) : removeChild.call(this, child);
+    };
+};
+
+const moveButton = (button, container) => {
+    patchMovedParent(button.parentElement);
+    container.appendChild(button);
+};
+
 // Create userpanel button container and move buttons
 // React remounts the userpanel and the bottom bar (e.g. during startup), which drops the moved buttons,
 // so this runs on every DOM change and only does work when something is missing.
@@ -492,7 +512,7 @@ const buildUserPanel = () => {
         // The friends/family buttons live in Steam's bottom bar and come back there when it remounts
         for (const selector of [CssClassNames.UserPanel.FriendButton, CssClassNames.UserPanel.FamilyButton]) {
             const button = document.querySelector(selector);
-            if (button && button.parentElement !== existing) existing.appendChild(button);
+            if (button && button.parentElement !== existing) moveButton(button, existing);
         }
         return;
     }
@@ -509,14 +529,14 @@ const buildUserPanel = () => {
     });
 
     buttonsToMove.forEach((button) => {
-        buttonContainer.appendChild(button);
+        moveButton(button, buttonContainer);
     });
 
     if (friendButton) {
-        buttonContainer.appendChild(friendButton);
+        moveButton(friendButton, buttonContainer);
     }
     if (familyButton) {
-        buttonContainer.appendChild(familyButton);
+        moveButton(familyButton, buttonContainer);
     }
 
     // Create custom settings button
